@@ -12,8 +12,8 @@
   --text: #f5f5f3;
   --mute: #a3a3a8;
   --green: #3ddc84;
-  --display: "Century Gothic", "CenturyGothic", "AppleGothic", "Questrial", "Didact Gothic", system-ui, sans-serif;
-  --body: "Century Gothic", "CenturyGothic", "AppleGothic", "Questrial", "Didact Gothic", system-ui, sans-serif;
+  --display: "Century Gothic", "CenturyGothic", "Didact Gothic", system-ui, sans-serif;
+  --body: "Century Gothic", "CenturyGothic", "Didact Gothic", system-ui, sans-serif;
 }
 
 *, *::before, *::after {
