@@ -3,49 +3,54 @@
         "title":  "Симуляции (Houdini)",
         "items":  [
                       {
-                          "name":  "bfly-02_1",
+                          "name":  "Sim_01",
                           "type":  "video",
-                          "src":  "./simulatoin/bfly-02_1.mp4"
+                          "src":  "./simulatoin/Sim_01.mp4"
                       },
                       {
-                          "name":  "dailyrender_01",
+                          "name":  "Sim_02",
                           "type":  "video",
-                          "src":  "./simulatoin/dailyrender_01.mp4"
+                          "src":  "./simulatoin/Sim_02.mp4"
                       },
                       {
-                          "name":  "Farsh",
+                          "name":  "Sim_03",
                           "type":  "video",
-                          "src":  "./simulatoin/Farsh.mp4"
+                          "src":  "./simulatoin/Sim_03.mp4"
                       },
                       {
-                          "name":  "Flag",
+                          "name":  "Sim_04",
                           "type":  "video",
-                          "src":  "./simulatoin/Flag.mp4"
+                          "src":  "./simulatoin/Sim_04.mp4"
                       },
                       {
-                          "name":  "plesen",
+                          "name":  "Sim_05",
                           "type":  "video",
-                          "src":  "./simulatoin/plesen.mp4"
+                          "src":  "./simulatoin/Sim_05.mp4"
                       },
                       {
-                          "name":  "rbd",
+                          "name":  "Sim_06",
                           "type":  "video",
-                          "src":  "./simulatoin/rbd.mp4"
+                          "src":  "./simulatoin/Sim_06.mp4"
                       },
                       {
-                          "name":  "Shot_01",
+                          "name":  "Sim_07",
                           "type":  "video",
-                          "src":  "./simulatoin/Shot_01.mp4"
+                          "src":  "./simulatoin/Sim_07.mp4"
                       },
                       {
-                          "name":  "W01_L01_Windows_01",
+                          "name":  "Sim_08",
                           "type":  "video",
-                          "src":  "./simulatoin/W01_L01_Windows_01.mp4"
+                          "src":  "./simulatoin/Sim_08.mp4"
                       },
                       {
-                          "name":  "W02_Brick_01",
+                          "name":  "Sim_09",
                           "type":  "video",
-                          "src":  "./simulatoin/W02_Brick_01.mp4"
+                          "src":  "./simulatoin/Sim_09.mp4"
+                      },
+                      {
+                          "name":  "Sim_10",
+                          "type":  "video",
+                          "src":  "./simulatoin/Sim_10.mp4"
                       }
                   ],
         "id":  "simulatoin",
@@ -55,104 +60,104 @@
         "title":  "3D-моделирование",
         "items":  [
                       {
-                          "name":  "air fryer_01",
+                          "name":  "3D_01",
                           "type":  "image",
-                          "src":  "./3d_modeling/air fryer_01.jpg"
+                          "src":  "./3d_modeling/3D_01.jpg"
                       },
                       {
-                          "name":  "air fryer_02",
+                          "name":  "3D_02",
                           "type":  "image",
-                          "src":  "./3d_modeling/air fryer_02.jpg"
+                          "src":  "./3d_modeling/3D_02.jpg"
                       },
                       {
-                          "name":  "air fryer_03",
+                          "name":  "3D_03",
                           "type":  "image",
-                          "src":  "./3d_modeling/air fryer_03.jpg"
+                          "src":  "./3d_modeling/3D_03.jpg"
                       },
                       {
-                          "name":  "air fryer_04",
+                          "name":  "3D_04",
                           "type":  "image",
-                          "src":  "./3d_modeling/air fryer_04.jpg"
+                          "src":  "./3d_modeling/3D_04.jpg"
                       },
                       {
-                          "name":  "Cake",
+                          "name":  "3D_05",
                           "type":  "image",
-                          "src":  "./3d_modeling/Cake.jpg"
+                          "src":  "./3d_modeling/3D_05.jpg"
                       },
                       {
-                          "name":  "diaper",
+                          "name":  "3D_06",
                           "type":  "image",
-                          "src":  "./3d_modeling/diaper.png"
+                          "src":  "./3d_modeling/3D_06.png"
                       },
                       {
-                          "name":  "Gillette",
+                          "name":  "3D_07",
                           "type":  "image",
-                          "src":  "./3d_modeling/Gillette.png"
+                          "src":  "./3d_modeling/3D_07.png"
                       },
                       {
-                          "name":  "House_01",
+                          "name":  "3D_08",
                           "type":  "image",
-                          "src":  "./3d_modeling/House_01.jpg"
+                          "src":  "./3d_modeling/3D_08.jpg"
                       },
                       {
-                          "name":  "House_02",
+                          "name":  "3D_09",
                           "type":  "image",
-                          "src":  "./3d_modeling/House_02.jpg"
+                          "src":  "./3d_modeling/3D_09.jpg"
                       },
                       {
-                          "name":  "House_03",
+                          "name":  "3D_10",
                           "type":  "image",
-                          "src":  "./3d_modeling/House_03.jpg"
+                          "src":  "./3d_modeling/3D_10.jpg"
                       },
                       {
-                          "name":  "House_04",
+                          "name":  "3D_11",
                           "type":  "image",
-                          "src":  "./3d_modeling/House_04.jpg"
+                          "src":  "./3d_modeling/3D_11.jpg"
                       },
                       {
-                          "name":  "Mix_models",
+                          "name":  "3D_12",
                           "type":  "image",
-                          "src":  "./3d_modeling/Mix_models.png"
+                          "src":  "./3d_modeling/3D_12.png"
                       },
                       {
-                          "name":  "NPZ_01",
+                          "name":  "3D_13",
                           "type":  "image",
-                          "src":  "./3d_modeling/NPZ_01.jpg"
+                          "src":  "./3d_modeling/3D_13.jpg"
                       },
                       {
-                          "name":  "photo_2025-12-08_13-37-01",
+                          "name":  "3D_14",
                           "type":  "image",
-                          "src":  "./3d_modeling/photo_2025-12-08_13-37-01.jpg"
+                          "src":  "./3d_modeling/3D_14.jpg"
                       },
                       {
-                          "name":  "photo_2025-12-08_13-37-02",
+                          "name":  "3D_15",
                           "type":  "image",
-                          "src":  "./3d_modeling/photo_2025-12-08_13-37-02.jpg"
+                          "src":  "./3d_modeling/3D_15.jpg"
                       },
                       {
-                          "name":  "sharpener_01",
+                          "name":  "3D_16",
                           "type":  "image",
-                          "src":  "./3d_modeling/sharpener_01.jpg"
+                          "src":  "./3d_modeling/3D_16.jpg"
                       },
                       {
-                          "name":  "Ship_Bober_01",
+                          "name":  "3D_17",
                           "type":  "image",
-                          "src":  "./3d_modeling/Ship_Bober_01.png"
+                          "src":  "./3d_modeling/3D_17.png"
                       },
                       {
-                          "name":  "Ship_Moscow_01",
+                          "name":  "3D_18",
                           "type":  "image",
-                          "src":  "./3d_modeling/Ship_Moscow_01.jpg"
+                          "src":  "./3d_modeling/3D_18.jpg"
                       },
                       {
-                          "name":  "SRV",
+                          "name":  "3D_19",
                           "type":  "image",
-                          "src":  "./3d_modeling/SRV.jpg"
+                          "src":  "./3d_modeling/3D_19.jpg"
                       },
                       {
-                          "name":  "Temple_01",
+                          "name":  "3D_20",
                           "type":  "image",
-                          "src":  "./3d_modeling/Temple_01.jpg"
+                          "src":  "./3d_modeling/3D_20.jpg"
                       }
                   ],
         "id":  "3d_modeling",
@@ -162,49 +167,54 @@
         "title":  "3D-анимация",
         "items":  [
                       {
-                          "name":  "3d_точилка",
+                          "name":  "3d_anim_01",
                           "type":  "video",
-                          "src":  "./3d_animation/light/3d_точилка.mp4"
+                          "src":  "./3d_animation/3d_anim_01.mp4"
                       },
                       {
-                          "name":  "animatic_02",
+                          "name":  "3d_anim_02",
                           "type":  "video",
-                          "src":  "./3d_animation/animatic_02.mp4"
+                          "src":  "./3d_animation/3d_anim_02.mp4"
                       },
                       {
-                          "name":  "IEK_v01.05",
+                          "name":  "3d_anim_03",
                           "type":  "video",
-                          "src":  "./3d_animation/light/IEK_v01.05.mp4"
+                          "src":  "./3d_animation/3d_anim_03.mp4"
                       },
                       {
-                          "name":  "Lego",
+                          "name":  "3d_anim_04",
                           "type":  "video",
-                          "src":  "./3d_animation/Lego.mp4"
+                          "src":  "./3d_animation/3d_anim_04.mp4"
                       },
                       {
-                          "name":  "lego_man02_1",
+                          "name":  "3d_anim_05",
                           "type":  "video",
-                          "src":  "./3d_animation/lego_man02_1.mp4"
+                          "src":  "./3d_animation/3d_anim_05.mp4"
                       },
                       {
-                          "name":  "Sibur_med_shots",
+                          "name":  "3d_anim_06",
                           "type":  "video",
-                          "src":  "./3d_animation/light/Sibur_med_shots.mp4"
+                          "src":  "./3d_animation/3d_anim_06.mp4"
                       },
                       {
-                          "name":  "Киров 650_shots",
+                          "name":  "3d_anim_07",
                           "type":  "video",
-                          "src":  "./3d_animation/light/Киров 650_shots1_1_4.mp4"
+                          "src":  "./3d_animation/3d_anim_07.mp4"
                       },
                       {
-                          "name":  "ПАО_ВИЗ_Установка опорной подставки",
+                          "name":  "3d_anim_08",
                           "type":  "video",
-                          "src":  "./3d_animation/light/ПАО_ВИЗ_Установка опорной подставки_1.mp4"
+                          "src":  "./3d_animation/3d_anim_08.mp4"
                       },
                       {
-                          "name":  "РВП_shots",
+                          "name":  "3d_anim_09",
                           "type":  "video",
-                          "src":  "./3d_animation/light/РВП_shots.mp4"
+                          "src":  "./3d_animation/3d_anim_09.mp4"
+                      },
+                      {
+                          "name":  "3d_anim_10",
+                          "type":  "video",
+                          "src":  "./3d_animation/3d_anim_10.mp4"
                       }
                   ],
         "id":  "3d_animation",
@@ -214,69 +224,69 @@
         "title":  "Продуктовый дизайн",
         "items":  [
                       {
-                          "name":  "01",
+                          "name":  "PD_01",
                           "type":  "image",
-                          "src":  "./product_design/01.jpg"
+                          "src":  "./product_design/PD_01.jpg"
                       },
                       {
-                          "name":  "02",
+                          "name":  "PD_02",
                           "type":  "image",
-                          "src":  "./product_design/02.jpg"
+                          "src":  "./product_design/PD_02.jpg"
                       },
                       {
-                          "name":  "03",
+                          "name":  "PD_03",
                           "type":  "image",
-                          "src":  "./product_design/03.jpg"
+                          "src":  "./product_design/PD_03.jpg"
                       },
                       {
-                          "name":  "Bobr",
+                          "name":  "PD_04",
                           "type":  "image",
-                          "src":  "./product_design/Bobr.png"
+                          "src":  "./product_design/PD_04.png"
                       },
                       {
-                          "name":  "diaper",
+                          "name":  "PD_05",
                           "type":  "image",
-                          "src":  "./product_design/diaper.png"
+                          "src":  "./product_design/PD_05.png"
                       },
                       {
-                          "name":  "IMG_20260304_144007_765",
+                          "name":  "PD_06",
                           "type":  "image",
-                          "src":  "./product_design/IMG_20260304_144007_765.jpg"
+                          "src":  "./product_design/PD_06.jpg"
                       },
                       {
-                          "name":  "IMG_20260304_144007_874",
+                          "name":  "PD_07",
                           "type":  "image",
-                          "src":  "./product_design/IMG_20260304_144007_874.jpg"
+                          "src":  "./product_design/PD_07.jpg"
                       },
                       {
-                          "name":  "IMG_20260304_144008_192",
+                          "name":  "PD_08",
                           "type":  "image",
-                          "src":  "./product_design/IMG_20260304_144008_192.jpg"
+                          "src":  "./product_design/PD_08.jpg"
                       },
                       {
-                          "name":  "IMG_20260304_144008_348",
+                          "name":  "PD_09",
                           "type":  "image",
-                          "src":  "./product_design/IMG_20260304_144008_348.jpg"
+                          "src":  "./product_design/PD_09.jpg"
                       },
                       {
-                          "name":  "IMG_20260318_202841_095",
+                          "name":  "PD_10",
                           "type":  "image",
-                          "src":  "./product_design/IMG_20260318_202841_095.jpg"
+                          "src":  "./product_design/PD_10.jpg"
                       },
                       {
-                          "name":  "photo_2025-06-02_14-11-18",
+                          "name":  "PD_11",
                           "type":  "image",
-                          "src":  "./product_design/photo_2025-06-02_14-11-18.jpg"
+                          "src":  "./product_design/PD_11.jpg"
                       },
                       {
-                          "name":  "photo_2026-07-02_15-09-01 (2)",
+                          "name":  "PD_12",
                           "type":  "image",
-                          "src":  "./product_design/photo_2026-07-02_15-09-01 (2).jpg"
+                          "src":  "./product_design/PD_12.jpg"
                       },
                       {
-                          "name":  "photo_2026-07-02_15-09-01 (3)",
+                          "name":  "PD_13",
                           "type":  "image",
-                          "src":  "./product_design/photo_2026-07-02_15-09-01 (3).jpg"
+                          "src":  "./product_design/PD_13.jpg"
                       }
                   ],
         "id":  "product_design",
@@ -286,219 +296,219 @@
         "title":  "Анимация логотипов",
         "items":  [
                       {
-                          "name":  "650_logo",
+                          "name":  "LA_01",
                           "type":  "video",
-                          "src":  "./logo_animation/650_logo.mp4"
+                          "src":  "./logo_animation/LA_01.mp4"
                       },
                       {
-                          "name":  "ACC_03",
+                          "name":  "LA_02",
                           "type":  "video",
-                          "src":  "./logo_animation/ACC_03.mp4"
+                          "src":  "./logo_animation/LA_02.mp4"
                       },
                       {
-                          "name":  "AVIAUPDATES_s02-1",
+                          "name":  "LA_03",
                           "type":  "video",
-                          "src":  "./logo_animation/AVIAUPDATES_s02-1.mp4"
+                          "src":  "./logo_animation/LA_03.mp4"
                       },
                       {
-                          "name":  "Breaking_Bread_03",
+                          "name":  "LA_04",
                           "type":  "video",
-                          "src":  "./logo_animation/Breaking_Bread_03.mp4"
+                          "src":  "./logo_animation/LA_04.mp4"
                       },
                       {
-                          "name":  "Ceres",
+                          "name":  "LA_05",
                           "type":  "video",
-                          "src":  "./logo_animation/Ceres.mp4"
+                          "src":  "./logo_animation/LA_05.mp4"
                       },
                       {
-                          "name":  "Coldpalmer_01",
+                          "name":  "LA_06",
                           "type":  "video",
-                          "src":  "./logo_animation/Coldpalmer_01.mp4"
+                          "src":  "./logo_animation/LA_06.mp4"
                       },
                       {
-                          "name":  "Comic_geek_speak_Orange_03",
+                          "name":  "LA_07",
                           "type":  "video",
-                          "src":  "./logo_animation/Comic_geek_speak_Orange_03.mp4"
+                          "src":  "./logo_animation/LA_07.mp4"
                       },
                       {
-                          "name":  "Concavebt_06",
+                          "name":  "LA_08",
                           "type":  "video",
-                          "src":  "./logo_animation/Concavebt_06.mp4"
+                          "src":  "./logo_animation/LA_08.mp4"
                       },
                       {
-                          "name":  "Daria_Kravinskaya_logo",
+                          "name":  "LA_09",
                           "type":  "video",
-                          "src":  "./logo_animation/Daria_Kravinskaya_logo.mp4"
+                          "src":  "./logo_animation/LA_09.mp4"
                       },
                       {
-                          "name":  "disruptiv_logo_1",
+                          "name":  "LA_10",
                           "type":  "video",
-                          "src":  "./logo_animation/disruptiv_logo_1.mp4"
+                          "src":  "./logo_animation/LA_10.mp4"
                       },
                       {
-                          "name":  "disruptiv_logo_2",
+                          "name":  "LA_11",
                           "type":  "video",
-                          "src":  "./logo_animation/disruptiv_logo_2.mp4"
+                          "src":  "./logo_animation/LA_11.mp4"
                       },
                       {
-                          "name":  "dustintalley530_09",
+                          "name":  "LA_12",
                           "type":  "video",
-                          "src":  "./logo_animation/dustintalley530_09.mp4"
+                          "src":  "./logo_animation/LA_12.mp4"
                       },
                       {
-                          "name":  "EJ_Borg_01-1",
+                          "name":  "LA_13",
                           "type":  "video",
-                          "src":  "./logo_animation/EJ_Borg_01-1.mp4"
+                          "src":  "./logo_animation/LA_13.mp4"
                       },
                       {
-                          "name":  "Emiliomelin_00",
+                          "name":  "LA_14",
                           "type":  "video",
-                          "src":  "./logo_animation/Emiliomelin_00.mp4"
+                          "src":  "./logo_animation/LA_14.mp4"
                       },
                       {
-                          "name":  "FaithFreedomFuture_MASTER_03-2",
+                          "name":  "LA_15",
                           "type":  "video",
-                          "src":  "./logo_animation/FaithFreedomFuture_MASTER_03-2.mp4"
+                          "src":  "./logo_animation/LA_15.mp4"
                       },
                       {
-                          "name":  "Flawed_\u0026_forgiven_podcast",
+                          "name":  "LA_16",
                           "type":  "video",
-                          "src":  "./logo_animation/Flawed_\u0026_forgiven_podcast.mp4"
+                          "src":  "./logo_animation/LA_16.mp4"
                       },
                       {
-                          "name":  "H.P.N",
+                          "name":  "LA_17",
                           "type":  "video",
-                          "src":  "./logo_animation/H.P.N.mp4"
+                          "src":  "./logo_animation/LA_17.mp4"
                       },
                       {
-                          "name":  "Happy_Pets_logo",
+                          "name":  "LA_18",
                           "type":  "video",
-                          "src":  "./logo_animation/Happy_Pets_logo.mp4"
+                          "src":  "./logo_animation/LA_18.mp4"
                       },
                       {
-                          "name":  "Lilo_1080x1920",
+                          "name":  "LA_19",
                           "type":  "video",
-                          "src":  "./logo_animation/Lilo_1080x1920.mp4"
+                          "src":  "./logo_animation/LA_19.mp4"
                       },
                       {
-                          "name":  "LOGO_Rosneft",
+                          "name":  "LA_20",
                           "type":  "video",
-                          "src":  "./logo_animation/LOGO_Rosneft.mp4"
+                          "src":  "./logo_animation/LA_20.mp4"
                       },
                       {
-                          "name":  "Onairmedia_02",
+                          "name":  "LA_21",
                           "type":  "video",
-                          "src":  "./logo_animation/Onairmedia_02.mp4"
+                          "src":  "./logo_animation/LA_21.mp4"
                       },
                       {
-                          "name":  "ourcheerycorner_s001-",
+                          "name":  "LA_22",
                           "type":  "video",
-                          "src":  "./logo_animation/ourcheerycorner_s001-.mp4"
+                          "src":  "./logo_animation/LA_22.mp4"
                       },
                       {
-                          "name":  "OUTRO_01_1",
+                          "name":  "LA_23",
                           "type":  "video",
-                          "src":  "./logo_animation/OUTRO_01_1.mp4"
+                          "src":  "./logo_animation/LA_23.mp4"
                       },
                       {
-                          "name":  "Outro_1080x1920_S_04",
+                          "name":  "LA_24",
                           "type":  "video",
-                          "src":  "./logo_animation/Outro_1080x1920_S_04.mp4"
+                          "src":  "./logo_animation/LA_24.mp4"
                       },
                       {
-                          "name":  "Painting",
+                          "name":  "LA_25",
                           "type":  "video",
-                          "src":  "./logo_animation/Painting.mp4"
+                          "src":  "./logo_animation/LA_25.mp4"
                       },
                       {
-                          "name":  "Popcorn_Heads_00",
+                          "name":  "LA_26",
                           "type":  "video",
-                          "src":  "./logo_animation/Popcorn_Heads_00.mp4"
+                          "src":  "./logo_animation/LA_26.mp4"
                       },
                       {
-                          "name":  "Pure_Light_Diamonds_03-3",
+                          "name":  "LA_27",
                           "type":  "video",
-                          "src":  "./logo_animation/Pure_Light_Diamonds_03-3.mp4"
+                          "src":  "./logo_animation/LA_27.mp4"
                       },
                       {
-                          "name":  "RVP_Logo",
+                          "name":  "LA_28",
                           "type":  "video",
-                          "src":  "./logo_animation/RVP_Logo.mp4"
+                          "src":  "./logo_animation/LA_28.mp4"
                       },
                       {
-                          "name":  "Sapio_podcast_04",
+                          "name":  "LA_29",
                           "type":  "video",
-                          "src":  "./logo_animation/Sapio_podcast_04.mp4"
+                          "src":  "./logo_animation/LA_29.mp4"
                       },
                       {
-                          "name":  "street_buzz_tv",
+                          "name":  "LA_30",
                           "type":  "video",
-                          "src":  "./logo_animation/street_buzz_tv.mp4"
+                          "src":  "./logo_animation/LA_30.mp4"
                       },
                       {
-                          "name":  "Talus",
+                          "name":  "LA_31",
                           "type":  "video",
-                          "src":  "./logo_animation/Talus.mp4"
+                          "src":  "./logo_animation/LA_31.mp4"
                       },
                       {
-                          "name":  "Talus_02",
+                          "name":  "LA_32",
                           "type":  "video",
-                          "src":  "./logo_animation/Talus_02.mp4"
+                          "src":  "./logo_animation/LA_32.mp4"
                       },
                       {
-                          "name":  "Taradel_Logo",
+                          "name":  "LA_33",
                           "type":  "video",
-                          "src":  "./logo_animation/Taradel_Logo.mp4"
+                          "src":  "./logo_animation/LA_33.mp4"
                       },
                       {
-                          "name":  "Taradel_Logo_Horizontal",
+                          "name":  "LA_34",
                           "type":  "video",
-                          "src":  "./logo_animation/Taradel_Logo_Horizontal.mp4"
+                          "src":  "./logo_animation/LA_34.mp4"
                       },
                       {
-                          "name":  "The_Stubborn_Digression_01-2",
+                          "name":  "LA_35",
                           "type":  "video",
-                          "src":  "./logo_animation/The_Stubborn_Digression_01-2.mp4"
+                          "src":  "./logo_animation/LA_35.mp4"
                       },
                       {
-                          "name":  "The_value_added_podcast",
+                          "name":  "LA_36",
                           "type":  "video",
-                          "src":  "./logo_animation/The_value_added_podcast.mp4"
+                          "src":  "./logo_animation/LA_36.mp4"
                       },
                       {
-                          "name":  "THROUGH_THE_KEYHOLE_02-5",
+                          "name":  "LA_37",
                           "type":  "video",
-                          "src":  "./logo_animation/THROUGH_THE_KEYHOLE_02-5.mov"
+                          "src":  "./logo_animation/LA_37.mp4"
                       },
                       {
-                          "name":  "tiekebednelson_s01",
+                          "name":  "LA_38",
                           "type":  "video",
-                          "src":  "./logo_animation/tiekebednelson_s01.mp4"
+                          "src":  "./logo_animation/LA_38.mov"
                       },
                       {
-                          "name":  "TINC_01",
+                          "name":  "LA_39",
                           "type":  "video",
-                          "src":  "./logo_animation/TINC_01.mp4"
+                          "src":  "./logo_animation/LA_39.mp4"
                       },
                       {
-                          "name":  "TINC_02",
+                          "name":  "LA_40",
                           "type":  "video",
-                          "src":  "./logo_animation/TINC_02.mp4"
+                          "src":  "./logo_animation/LA_40.mp4"
                       },
                       {
-                          "name":  "Velocity_Profits_01",
+                          "name":  "LA_41",
                           "type":  "video",
-                          "src":  "./logo_animation/Velocity_Profits_01.mp4"
+                          "src":  "./logo_animation/LA_41.mp4"
                       },
                       {
-                          "name":  "With_Otto_rabe",
+                          "name":  "LA_42",
                           "type":  "video",
-                          "src":  "./logo_animation/With_Otto_rabe.mp4"
+                          "src":  "./logo_animation/LA_42.mp4"
                       },
                       {
-                          "name":  "Xolo_Logo_02-1",
+                          "name":  "LA_43",
                           "type":  "video",
-                          "src":  "./logo_animation/Xolo_Logo_02-1.mp4"
+                          "src":  "./logo_animation/LA_43.mp4"
                       }
                   ],
         "id":  "logo_animation",
@@ -508,69 +518,64 @@
         "title":  "Модели под 3D-печать",
         "items":  [
                       {
-                          "name":  "3d_print",
+                          "name":  "3d_p_01",
                           "type":  "image",
-                          "src":  "./models_for_3d_pirnt/3d_print.png"
+                          "src":  "./models_for_3d_pirnt/3d_p_01.png"
                       },
                       {
-                          "name":  "3d_print_01",
+                          "name":  "3d_p_02",
                           "type":  "image",
-                          "src":  "./models_for_3d_pirnt/3d_print_01.jpg"
+                          "src":  "./models_for_3d_pirnt/3d_p_02.jpg"
                       },
                       {
-                          "name":  "3d_print_02",
+                          "name":  "3d_p_03",
                           "type":  "image",
-                          "src":  "./models_for_3d_pirnt/3d_print_02.jpg"
+                          "src":  "./models_for_3d_pirnt/3d_p_03.jpg"
                       },
                       {
-                          "name":  "3d_print2",
+                          "name":  "3d_p_04",
                           "type":  "image",
-                          "src":  "./models_for_3d_pirnt/3d_print2.png"
+                          "src":  "./models_for_3d_pirnt/3d_p_04.png"
                       },
                       {
-                          "name":  "goldberg",
+                          "name":  "3d_p_05",
                           "type":  "image",
-                          "src":  "./models_for_3d_pirnt/goldberg.png"
+                          "src":  "./models_for_3d_pirnt/3d_p_05.png"
                       },
                       {
-                          "name":  "photo_2025-12-08_13-37-01",
+                          "name":  "3d_p_06",
                           "type":  "image",
-                          "src":  "./models_for_3d_pirnt/photo_2025-12-08_13-37-01.jpg"
+                          "src":  "./models_for_3d_pirnt/3d_p_06.jpg"
                       },
                       {
-                          "name":  "photo_2025-12-08_13-37-02 (2)",
+                          "name":  "3d_p_07",
                           "type":  "image",
-                          "src":  "./models_for_3d_pirnt/photo_2025-12-08_13-37-02 (2).jpg"
+                          "src":  "./models_for_3d_pirnt/3d_p_07.jpg"
                       },
                       {
-                          "name":  "photo_2025-12-08_13-37-02",
+                          "name":  "3d_p_08",
                           "type":  "image",
-                          "src":  "./models_for_3d_pirnt/photo_2025-12-08_13-37-02.jpg"
+                          "src":  "./models_for_3d_pirnt/3d_p_08.jpg"
                       },
                       {
-                          "name":  "photo_2026-09-24_15-00-45",
+                          "name":  "3d_p_09",
                           "type":  "image",
-                          "src":  "./models_for_3d_pirnt/photo_2026-09-24_15-00-45.jpg"
+                          "src":  "./models_for_3d_pirnt/3d_p_09.jpg"
                       },
                       {
-                          "name":  "photo_2026-11-26_19-03-44",
+                          "name":  "3d_p_10",
                           "type":  "image",
-                          "src":  "./models_for_3d_pirnt/photo_2026-11-26_19-03-44.jpg"
+                          "src":  "./models_for_3d_pirnt/3d_p_10.jpg"
                       },
                       {
-                          "name":  "photo_2026-11-26_19-03-45 (2)",
+                          "name":  "3d_p_11",
                           "type":  "image",
-                          "src":  "./models_for_3d_pirnt/photo_2026-11-26_19-03-45 (2).jpg"
+                          "src":  "./models_for_3d_pirnt/3d_p_11.jpg"
                       },
                       {
-                          "name":  "SRV",
+                          "name":  "3d_p_12",
                           "type":  "image",
-                          "src":  "./models_for_3d_pirnt/SRV.jpg"
-                      },
-                      {
-                          "name":  "СРВ",
-                          "type":  "image",
-                          "src":  "./models_for_3d_pirnt/СРВ.jpg"
+                          "src":  "./models_for_3d_pirnt/3d_p_12.jpg"
                       }
                   ],
         "id":  "models_for_3d_pirnt",
@@ -580,59 +585,59 @@
         "title":  "2D-анимация и инфографика",
         "items":  [
                       {
-                          "name":  "02_MASTER (0-00-02-13)",
+                          "name":  "A_inf_01",
                           "type":  "image",
-                          "src":  "./2d_animation_infografic/02_MASTER (0-00-02-13).jpg"
+                          "src":  "./2d_animation_infografic/A_inf_01.jpg"
                       },
                       {
-                          "name":  "1st_september",
+                          "name":  "A_inf_02",
                           "type":  "video",
-                          "src":  "./2d_animation_infografic/1st_september.mp4"
+                          "src":  "./2d_animation_infografic/A_inf_02.mp4"
                       },
                       {
-                          "name":  "edit_hlynov_15sec_29.01.24",
+                          "name":  "A_inf_03",
                           "type":  "video",
-                          "src":  "./2d_animation_infografic/edit_hlynov_15sec_29.01.24.mp4"
+                          "src":  "./2d_animation_infografic/A_inf_03.mp4"
                       },
                       {
-                          "name":  "Moscow",
+                          "name":  "A_inf_04",
                           "type":  "video",
-                          "src":  "./2d_animation_infografic/Moscow.mp4"
+                          "src":  "./2d_animation_infografic/A_inf_04.mp4"
                       },
                       {
-                          "name":  "stud_goda2024",
+                          "name":  "A_inf_05",
                           "type":  "image",
-                          "src":  "./2d_animation_infografic/stud_goda2024.png"
+                          "src":  "./2d_animation_infografic/A_inf_05.png"
                       },
                       {
-                          "name":  "Tavros",
+                          "name":  "A_inf_06",
                           "type":  "video",
-                          "src":  "./2d_animation_infografic/Tavros.mp4"
+                          "src":  "./2d_animation_infografic/A_inf_06.mp4"
                       },
                       {
-                          "name":  "Битва городов",
+                          "name":  "A_inf_07",
                           "type":  "video",
-                          "src":  "./3d_animation/light/Битва городов.mp4"
+                          "src":  "./3d_animation/3d_anim_05.mp4"
                       },
                       {
-                          "name":  "ВДНХ_КИРОВ_Горизонтальный",
+                          "name":  "A_inf_08",
                           "type":  "video",
-                          "src":  "./3d_animation/light/ВДНХ_КИРОВ_Горизонтальный.mp4"
+                          "src":  "./3d_animation/3d_anim_06.mp4"
                       },
                       {
-                          "name":  "Моя_Москва_Ep_05",
+                          "name":  "A_inf_09",
                           "type":  "video",
-                          "src":  "./2d_animation_infografic/Моя_Москва_Ep_05.mp4"
+                          "src":  "./2d_animation_infografic/A_inf_09.mp4"
                       },
                       {
-                          "name":  "МЦКИ_19.12.23",
+                          "name":  "A_inf_10",
                           "type":  "video",
-                          "src":  "./3d_animation/light/МЦКИ_19.12.23.mp4"
+                          "src":  "./3d_animation/3d_anim_08.mp4"
                       },
                       {
-                          "name":  "пельмешки от олежки 2612",
+                          "name":  "A_inf_11",
                           "type":  "video",
-                          "src":  "./2d_animation_infografic/пельмешки от олежки 2612.mp4"
+                          "src":  "./2d_animation_infografic/A_inf_11.mp4"
                       }
                   ],
         "id":  "2d_animation_infografic",
@@ -641,16 +646,7 @@
     {
         "title":  "AGR (Архитектурная графика)",
         "items":  [
-                      {
-                          "name":  "01",
-                          "type":  "image",
-                          "src":  "./AGR/01.jpg"
-                      },
-                      {
-                          "name":  "02",
-                          "type":  "image",
-                          "src":  "./AGR/02.jpg"
-                      }
+
                   ],
         "id":  "AGR",
         "subtitle":  "АГР-визуализация и архитектурные рендеры"

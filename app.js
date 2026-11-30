@@ -173,9 +173,13 @@
         if (item.type === "video") {
           const video = document.createElement("video");
           video.muted = true;
+          video.defaultMuted = true;
+          video.setAttribute("muted", "");
+          video.autoplay = true;
           video.loop = true;
           video.playsInline = true;
-          video.preload = iIdx < 2 ? "metadata" : "none";
+          video.setAttribute("playsinline", "");
+          video.preload = iIdx < 2 ? "auto" : "none";
           video.dataset.src = item.src;
           if (iIdx < 2) {
             video.src = item.src;
@@ -221,8 +225,7 @@
       const dotsRow = document.createElement("div");
       dotsRow.className = "dots-row";
 
-      // Show compact dots only for smaller sets so 3-col cards stay neat
-      const showDots = items.length <= 12;
+      const showDots = true;
       const dots = showDots
         ? items.map((_, iIdx) => {
             const dot = document.createElement("button");
@@ -252,13 +255,29 @@
           const v = s.querySelector("video");
           if (!v) return;
           if (sIdx === idx) {
-            if (!v.src && v.dataset.src) v.src = v.dataset.src;
-            v.play().catch(() => {});
+            v.muted = true;
+            v.preload = "auto";
+            if (!v.src && v.dataset.src) {
+              v.src = v.dataset.src;
+              v.load();
+            }
+            const tryPlay = () => {
+              if (s.classList.contains("is-active")) {
+                v.play().catch(() => {});
+              }
+            };
+            if (v.readyState >= 2) {
+              tryPlay();
+            } else {
+              v.addEventListener("canplay", tryPlay, { once: true });
+              tryPlay();
+            }
           } else {
             v.pause();
             // Preload next slide video gently
             const nextIdx = (idx + 1) % items.length;
             if (sIdx === nextIdx && !v.src && v.dataset.src) {
+              v.preload = "metadata";
               v.src = v.dataset.src;
             }
           }
