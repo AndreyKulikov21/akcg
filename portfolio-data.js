@@ -85,16 +85,6 @@
                           "src":  "./3d_modeling/3D_05.jpg"
                       },
                       {
-                          "name":  "3D_06",
-                          "type":  "image",
-                          "src":  "./3d_modeling/3D_06.png"
-                      },
-                      {
-                          "name":  "3D_07",
-                          "type":  "image",
-                          "src":  "./3d_modeling/3D_07.png"
-                      },
-                      {
                           "name":  "3D_08",
                           "type":  "image",
                           "src":  "./3d_modeling/3D_08.jpg"

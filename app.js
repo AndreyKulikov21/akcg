@@ -167,20 +167,12 @@
 
       const hasVideo = items.some((it) => it.type === "video");
       const intervalMs = hasVideo ? 6000 : 3000;
-      const intervalLabel = hasVideo ? "Авто · 6с" : "Авто · 3с";
 
       const counter = document.createElement("span");
       counter.className = "counter-badge";
       counter.textContent = `01 / ${pad2(items.length)}`;
 
-      const autoBtn = document.createElement("button");
-      autoBtn.type = "button";
-      autoBtn.className = "auto-btn is-playing";
-      autoBtn.textContent = intervalLabel;
-      autoBtn.title = `Включить или поставить на паузу автоперелистывание (${hasVideo ? "раз в 6 секунд" : "раз в 3 секунды"})`;
-
       controls.appendChild(counter);
-      controls.appendChild(autoBtn);
       head.appendChild(titleWrap);
       head.appendChild(controls);
       block.appendChild(head);
@@ -381,14 +373,6 @@
         e.stopPropagation();
         goTo(current + 1);
         resetTimer();
-      });
-
-      autoBtn.addEventListener("click", () => {
-        isPlaying = !isPlaying;
-        autoBtn.classList.toggle("is-playing", isPlaying);
-        autoBtn.textContent = isPlaying ? intervalLabel : "Пауза";
-        if (isPlaying) startTimer();
-        else stopTimer();
       });
 
       updateUI();

@@ -692,16 +692,16 @@ a {
 
 .portfolio-stack {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
   align-items: stretch;
 }
 
 .folder-block {
   background: var(--ink-2);
   border: 1px solid var(--line);
-  border-radius: 20px;
-  padding: 18px;
+  border-radius: 22px;
+  padding: 22px;
   scroll-margin-top: 90px;
   display: flex;
   flex-direction: column;
@@ -711,9 +711,10 @@ a {
 
 .folder-head {
   display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin-bottom: 14px;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
 }
 
 .folder-title-wrap {
@@ -734,7 +735,7 @@ a {
 .folder-title {
   font-family: var(--display);
   font-weight: 800;
-  font-size: 19px;
+  font-size: 22px;
   line-height: 1.15;
   text-transform: uppercase;
   margin: 0;
@@ -839,8 +840,8 @@ a {
   top: 50%;
   transform: translateY(-50%);
   z-index: 5;
-  width: 36px;
-  height: 36px;
+  width: 42px;
+  height: 42px;
   border-radius: 50%;
   border: 1px solid rgba(255, 255, 255, 0.22);
   background: rgba(12, 12, 13, 0.85);
@@ -859,8 +860,8 @@ a {
   transform: translateY(-50%) scale(1.06);
 }
 
-.nav-arrow.prev { left: 8px; }
-.nav-arrow.next { right: 8px; }
+.nav-arrow.prev { left: 12px; }
+.nav-arrow.next { right: 12px; }
 
 .slide-caption-bar {
   display: flex;
