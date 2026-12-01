@@ -53,5 +53,6 @@ Write-Host "portfolio-data.js updated!" -ForegroundColor Green
 Set-Location $root
 git add .
 git commit -m "Update portfolio"
+git pull --rebase
 git push
 Write-Host "Done! Changes pushed to GitHub." -ForegroundColor Cyan
