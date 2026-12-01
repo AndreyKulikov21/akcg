@@ -1,17 +1,5 @@
 (function () {
-  // 1. Twinkling stars in Hero Stage
-  const starsBox = document.getElementById("heroStars");
-  if (starsBox) {
-    for (let i = 0; i < 20; i++) {
-      const b = document.createElement("b");
-      b.style.left = (Math.random() * 94 + 3).toFixed(1) + "%";
-      b.style.top = (Math.random() * 90 + 5).toFixed(1) + "%";
-      b.style.animationDelay = (Math.random() * 3).toFixed(2) + "s";
-      starsBox.appendChild(b);
-    }
-  }
-
-  // 2. Portfolio Folder Carousels (auto-advance every 1000ms + manual arrows)
+  // 1. Portfolio Folder Carousels (visibility-aware auto-advance + manual arrows)
   const folders = window.PORTFOLIO_FOLDERS || [];
   const filtersEl = document.getElementById("portfolioFilters");
   const stackEl = document.getElementById("portfolioStack");
@@ -102,20 +90,55 @@
   });
 
   if (filtersEl && stackEl) {
+    const selectedIds = new Set();
+    const folderBlocks = [];
+    const filterButtons = [];
+
+    const allBtn = document.createElement("button");
+    allBtn.type = "button";
+    allBtn.className = "filter-pill is-active";
+    allBtn.textContent = "Все";
+    allBtn.addEventListener("click", () => {
+      selectedIds.clear();
+      applyFilters();
+    });
+    filtersEl.appendChild(allBtn);
+
+    function applyFilters() {
+      const showAll = selectedIds.size === 0;
+      allBtn.classList.toggle("is-active", showAll);
+      filterButtons.forEach(({ id, btn }) => {
+        btn.classList.toggle("is-active", selectedIds.has(id));
+      });
+      folderBlocks.forEach(({ id, block }) => {
+        block.style.display = showAll || selectedIds.has(id) ? "" : "none";
+      });
+    }
+
     folders.forEach((folder, fIdx) => {
       const items = folder.items || [];
 
-      // Filter pill
-      const pill = document.createElement("a");
+      // Multi-select filter pill
+      const pill = document.createElement("button");
+      pill.type = "button";
       pill.className = "filter-pill";
-      pill.href = `#folder-${folder.id}`;
       pill.textContent = `${folder.title} (${items.length})`;
+      pill.addEventListener("click", () => {
+        if (selectedIds.has(folder.id)) {
+          selectedIds.delete(folder.id);
+        } else {
+          selectedIds.add(folder.id);
+        }
+        applyFilters();
+      });
       filtersEl.appendChild(pill);
+      filterButtons.push({ id: folder.id, btn: pill });
 
       // Folder block
       const block = document.createElement("article");
       block.className = "folder-block";
       block.id = `folder-${folder.id}`;
+      folderBlocks.push({ id: folder.id, block });
 
       const head = document.createElement("div");
       head.className = "folder-head";
@@ -248,13 +271,14 @@
 
       let current = 0;
       let isPlaying = true;
+      let isVisible = false;
       let timerId = null;
 
       function syncMedia(idx) {
         slides.forEach((s, sIdx) => {
           const v = s.querySelector("video");
           if (!v) return;
-          if (sIdx === idx) {
+          if (sIdx === idx && isVisible) {
             v.muted = true;
             v.preload = "auto";
             if (!v.src && v.dataset.src) {
@@ -262,7 +286,7 @@
               v.load();
             }
             const tryPlay = () => {
-              if (s.classList.contains("is-active")) {
+              if (s.classList.contains("is-active") && isVisible) {
                 v.play().catch(() => {});
               }
             };
@@ -274,9 +298,9 @@
             }
           } else {
             v.pause();
-            // Preload next slide video gently
+            // Gently preload only the immediate next video when block is visible
             const nextIdx = (idx + 1) % items.length;
-            if (sIdx === nextIdx && !v.src && v.dataset.src) {
+            if (isVisible && sIdx === nextIdx && !v.src && v.dataset.src) {
               v.preload = "metadata";
               v.src = v.dataset.src;
             }
@@ -303,9 +327,9 @@
 
       function startTimer() {
         stopTimer();
-        if (!isPlaying || items.length <= 1) return;
+        if (!isPlaying || !isVisible || items.length <= 1) return;
         timerId = setInterval(() => {
-          if (!lbState) {
+          if (!lbState && !document.hidden) {
             goTo(current + 1);
           }
         }, intervalMs);
@@ -319,7 +343,32 @@
       }
 
       function resetTimer() {
-        if (isPlaying) startTimer();
+        if (isPlaying && isVisible) startTimer();
+      }
+
+      function setVisible(visible) {
+        if (isVisible === visible) return;
+        isVisible = visible;
+        syncMedia(current);
+        if (isVisible) {
+          startTimer();
+        } else {
+          stopTimer();
+        }
+      }
+
+      if ("IntersectionObserver" in window) {
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              setVisible(entry.isIntersecting && block.style.display !== "none");
+            });
+          },
+          { rootMargin: "150px 0px" }
+        );
+        io.observe(block);
+      } else {
+        setVisible(true);
       }
 
       prevBtn.addEventListener("click", (e) => {
@@ -343,8 +392,7 @@
       });
 
       updateUI();
-      startTimer();
-      folderControllers.push({ startTimer, stopTimer });
+      folderControllers.push({ startTimer, stopTimer, setVisible });
     });
   }
 })();

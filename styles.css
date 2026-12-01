@@ -57,8 +57,7 @@ a {
   position: sticky;
   top: 0;
   z-index: 30;
-  background: color-mix(in srgb, var(--ink) 86%, transparent);
-  backdrop-filter: blur(10px);
+  background: rgba(10, 10, 11, 0.95);
   border-bottom: 1px solid var(--line);
 }
 
@@ -676,12 +675,19 @@ a {
   text-transform: uppercase;
   letter-spacing: 0.04em;
   text-decoration: none;
+  cursor: pointer;
   transition: all 0.18s ease;
 }
 
 .filter-pill:hover {
   border-color: var(--coral);
   color: #fff;
+}
+
+.filter-pill.is-active {
+  background: var(--coral);
+  border-color: var(--coral);
+  color: var(--on-accent);
 }
 
 .portfolio-stack {
@@ -802,19 +808,21 @@ a {
 .carousel-slide {
   position: absolute;
   inset: 0;
-  display: flex;
+  display: none;
   align-items: center;
   justify-content: center;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.28s ease;
   cursor: zoom-in;
 }
 
 .carousel-slide.is-active {
-  opacity: 1;
-  pointer-events: auto;
+  display: flex;
   z-index: 2;
+  animation: slideFadeIn 0.22s ease;
+}
+
+@keyframes slideFadeIn {
+  from { opacity: 0.35; }
+  to { opacity: 1; }
 }
 
 .carousel-slide img,
@@ -834,9 +842,8 @@ a {
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  background: rgba(12, 12, 13, 0.78);
-  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(12, 12, 13, 0.85);
   color: #fff;
   display: inline-flex;
   align-items: center;
@@ -1114,8 +1121,7 @@ footer {
   position: fixed;
   inset: 0;
   z-index: 100;
-  background: rgba(8, 8, 9, 0.94);
-  backdrop-filter: blur(8px);
+  background: rgba(8, 8, 9, 0.95);
   display: none;
   align-items: center;
   justify-content: center;
