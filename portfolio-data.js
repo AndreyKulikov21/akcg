@@ -140,6 +140,11 @@
                           "src":  "./3d_modeling/3D_18.jpg"
                       },
                       {
+                          "name":  "3D_18",
+                          "type":  "image",
+                          "src":  "./3d_modeling/3D_18.png"
+                      },
+                      {
                           "name":  "3D_19",
                           "type":  "image",
                           "src":  "./3d_modeling/3D_19.jpg"
