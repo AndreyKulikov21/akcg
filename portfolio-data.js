@@ -67,17 +67,17 @@
                       {
                           "name":  "3D_02",
                           "type":  "image",
-                          "src":  "./3d_modeling/3D_02.jpg"
+                          "src":  "./3d_modeling/3D_02.png"
                       },
                       {
                           "name":  "3D_03",
                           "type":  "image",
-                          "src":  "./3d_modeling/3D_03.jpg"
+                          "src":  "./3d_modeling/3D_03.png"
                       },
                       {
                           "name":  "3D_04",
                           "type":  "image",
-                          "src":  "./3d_modeling/3D_04.jpg"
+                          "src":  "./3d_modeling/3D_04.png"
                       },
                       {
                           "name":  "3D_05",
@@ -110,11 +110,6 @@
                           "src":  "./3d_modeling/3D_12.png"
                       },
                       {
-                          "name":  "3D_13",
-                          "type":  "image",
-                          "src":  "./3d_modeling/3D_13.jpg"
-                      },
-                      {
                           "name":  "3D_14",
                           "type":  "image",
                           "src":  "./3d_modeling/3D_14.jpg"
@@ -130,29 +125,14 @@
                           "src":  "./3d_modeling/3D_16.jpg"
                       },
                       {
-                          "name":  "3D_17",
-                          "type":  "image",
-                          "src":  "./3d_modeling/3D_17.png"
-                      },
-                      {
-                          "name":  "3D_18",
-                          "type":  "image",
-                          "src":  "./3d_modeling/3D_18.jpg"
-                      },
-                      {
-                          "name":  "3D_18",
-                          "type":  "image",
-                          "src":  "./3d_modeling/3D_18.png"
-                      },
-                      {
                           "name":  "3D_19",
                           "type":  "image",
                           "src":  "./3d_modeling/3D_19.jpg"
                       },
                       {
-                          "name":  "3D_20",
+                          "name":  "3D_21",
                           "type":  "image",
-                          "src":  "./3d_modeling/3D_20.jpg"
+                          "src":  "./3d_modeling/3D_21.png"
                       }
                   ],
         "id":  "3d_modeling",
@@ -167,49 +147,59 @@
                           "src":  "./3d_animation/3d_anim_01.mp4"
                       },
                       {
-                          "name":  "3d_anim_02",
-                          "type":  "video",
-                          "src":  "./3d_animation/3d_anim_02.mp4"
-                      },
-                      {
                           "name":  "3d_anim_03",
                           "type":  "video",
                           "src":  "./3d_animation/3d_anim_03.mp4"
                       },
                       {
-                          "name":  "3d_anim_04",
+                          "name":  "Sim_01",
                           "type":  "video",
-                          "src":  "./3d_animation/3d_anim_04.mp4"
+                          "src":  "./3d_animation/Sim_01.mp4"
                       },
                       {
-                          "name":  "3d_anim_05",
+                          "name":  "Sim_02",
                           "type":  "video",
-                          "src":  "./3d_animation/3d_anim_05.mp4"
+                          "src":  "./3d_animation/Sim_02.mp4"
                       },
                       {
-                          "name":  "3d_anim_06",
+                          "name":  "Sim_03",
                           "type":  "video",
-                          "src":  "./3d_animation/3d_anim_06.mp4"
+                          "src":  "./3d_animation/Sim_03.mp4"
                       },
                       {
-                          "name":  "3d_anim_07",
+                          "name":  "Sim_04",
                           "type":  "video",
-                          "src":  "./3d_animation/3d_anim_07.mp4"
+                          "src":  "./3d_animation/Sim_04.mp4"
                       },
                       {
-                          "name":  "3d_anim_08",
+                          "name":  "Sim_05",
                           "type":  "video",
-                          "src":  "./3d_animation/3d_anim_08.mp4"
+                          "src":  "./3d_animation/Sim_05.mp4"
                       },
                       {
-                          "name":  "3d_anim_09",
+                          "name":  "Sim_06",
                           "type":  "video",
-                          "src":  "./3d_animation/3d_anim_09.mp4"
+                          "src":  "./3d_animation/Sim_06.mp4"
                       },
                       {
-                          "name":  "3d_anim_10",
+                          "name":  "Sim_07",
                           "type":  "video",
-                          "src":  "./3d_animation/3d_anim_10.mp4"
+                          "src":  "./3d_animation/Sim_07.mp4"
+                      },
+                      {
+                          "name":  "Sim_08",
+                          "type":  "video",
+                          "src":  "./3d_animation/Sim_08.mp4"
+                      },
+                      {
+                          "name":  "Sim_09",
+                          "type":  "video",
+                          "src":  "./3d_animation/Sim_09.mp4"
+                      },
+                      {
+                          "name":  "Sim_10",
+                          "type":  "video",
+                          "src":  "./3d_animation/Sim_10.mp4"
                       }
                   ],
         "id":  "3d_animation",
@@ -232,16 +222,6 @@
                           "name":  "PD_03",
                           "type":  "image",
                           "src":  "./product_design/PD_03.jpg"
-                      },
-                      {
-                          "name":  "PD_04",
-                          "type":  "image",
-                          "src":  "./product_design/PD_04.png"
-                      },
-                      {
-                          "name":  "PD_05",
-                          "type":  "image",
-                          "src":  "./product_design/PD_05.png"
                       },
                       {
                           "name":  "PD_06",
@@ -272,11 +252,6 @@
                           "name":  "PD_11",
                           "type":  "image",
                           "src":  "./product_design/PD_11.jpg"
-                      },
-                      {
-                          "name":  "PD_12",
-                          "type":  "image",
-                          "src":  "./product_design/PD_12.jpg"
                       },
                       {
                           "name":  "PD_13",
@@ -590,49 +565,9 @@
                           "src":  "./2d_animation_infografic/A_inf_02.mp4"
                       },
                       {
-                          "name":  "A_inf_03",
-                          "type":  "video",
-                          "src":  "./2d_animation_infografic/A_inf_03.mp4"
-                      },
-                      {
-                          "name":  "A_inf_04",
-                          "type":  "video",
-                          "src":  "./2d_animation_infografic/A_inf_04.mp4"
-                      },
-                      {
                           "name":  "A_inf_05",
                           "type":  "image",
                           "src":  "./2d_animation_infografic/A_inf_05.png"
-                      },
-                      {
-                          "name":  "A_inf_06",
-                          "type":  "video",
-                          "src":  "./2d_animation_infografic/A_inf_06.mp4"
-                      },
-                      {
-                          "name":  "A_inf_07",
-                          "type":  "video",
-                          "src":  "./3d_animation/3d_anim_05.mp4"
-                      },
-                      {
-                          "name":  "A_inf_08",
-                          "type":  "video",
-                          "src":  "./3d_animation/3d_anim_06.mp4"
-                      },
-                      {
-                          "name":  "A_inf_09",
-                          "type":  "video",
-                          "src":  "./2d_animation_infografic/A_inf_09.mp4"
-                      },
-                      {
-                          "name":  "A_inf_10",
-                          "type":  "video",
-                          "src":  "./3d_animation/3d_anim_08.mp4"
-                      },
-                      {
-                          "name":  "A_inf_11",
-                          "type":  "video",
-                          "src":  "./2d_animation_infografic/A_inf_11.mp4"
                       }
                   ],
         "id":  "2d_animation_infografic",

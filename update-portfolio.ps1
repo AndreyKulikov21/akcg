@@ -1,11 +1,5 @@
 ﻿$root = Split-Path -Parent $MyInvocation.MyCommand.Path
 
-$aliasMap = @{
-  "2d_animation_infografic\A_inf_07.mp4" = @{ name = "A_inf_07"; src = "./3d_animation/3d_anim_05.mp4"; type = "video" }
-  "2d_animation_infografic\A_inf_08.mp4" = @{ name = "A_inf_08"; src = "./3d_animation/3d_anim_06.mp4"; type = "video" }
-  "2d_animation_infografic\A_inf_10.mp4" = @{ name = "A_inf_10"; src = "./3d_animation/3d_anim_08.mp4"; type = "video" }
-}
-
 $folders = @(
   @{ id = "simulatoin"; title = "Симуляции (Houdini)"; subtitle = "Процедурные эффекты, физика и динамические симуляции" },
   @{ id = "3d_modeling"; title = "3D-моделирование"; subtitle = "Hard Surface, архитектура, техника и продуктовые ассеты в Blender" },
@@ -24,17 +18,12 @@ foreach ($f in $folders) {
   if (Test-Path $dir) {
     $files = Get-ChildItem -File -Path $dir | Sort-Object Name
     foreach ($file in $files) {
-      $relKey = "$($f.id)\$($file.Name)"
-      if ($aliasMap.ContainsKey($relKey)) {
-        $items += $aliasMap[$relKey]
-      } else {
-        $ext = $file.Extension.ToLower()
-        $type = if ($ext -in @('.mp4', '.mov', '.webm')) { 'video' } else { 'image' }
-        $items += @{
-          name = [System.IO.Path]::GetFileNameWithoutExtension($file.Name)
-          src = "./$($f.id)/$($file.Name)"
-          type = $type
-        }
+      $ext = $file.Extension.ToLower()
+      $type = if ($ext -in @('.mp4', '.mov', '.webm')) { 'video' } else { 'image' }
+      $items += @{
+        name = [System.IO.Path]::GetFileNameWithoutExtension($file.Name)
+        src = "./$($f.id)/$($file.Name)"
+        type = $type
       }
     }
   }
