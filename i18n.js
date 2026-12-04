@@ -117,6 +117,7 @@
       foot_col1_title: "Специалист",
       foot_col1_body: "Андрей Куликов · CG Generalist / 3D & Motion<br>Удалённая работа по РФ и миру",
       foot_col2_title: "Контакты",
+      foot_phone_lbl: "Телефон",
       foot_col3_title: "Основной стек",
       filter_all: "Все",
       empty_folder: "Раздел в процессе наполнения. Материалы появятся в ближайшее время."
@@ -238,6 +239,7 @@
       foot_col1_title: "Specialist",
       foot_col1_body: "Andrey Kulikov · CG Generalist / 3D & Motion<br>Remote Worldwide",
       foot_col2_title: "Contacts",
+      foot_phone_lbl: "Phone",
       foot_col3_title: "Core Stack",
       filter_all: "All",
       empty_folder: "Section is being updated. New works coming soon."
