@@ -3,6 +3,11 @@
         "title":  "Симуляции (Houdini)",
         "items":  [
                       {
+                          "name":  "Pyro_01",
+                          "type":  "video",
+                          "src":  "./simulatoin/Pyro_01.mp4"
+                      },
+                      {
                           "name":  "Sim_01",
                           "type":  "video",
                           "src":  "./simulatoin/Sim_01.mp4"
