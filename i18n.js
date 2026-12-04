@@ -278,6 +278,10 @@
     AGR: {
       title: "AGR (Architectural Graphics)",
       subtitle: "Architectural visualization and exterior renders"
+    },
+    sfx: {
+      title: "Sound Design & SFX",
+      subtitle: "Sound design for videos, sound effects, and atmosphere"
     }
   };
 
