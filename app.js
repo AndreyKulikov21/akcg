@@ -56,7 +56,8 @@
       img.alt = item.name;
       lbMedia.appendChild(img);
     }
-    lbCaption.textContent = `${folder.title} — ${item.name} (${lbState.itemIndex + 1} / ${items.length})`;
+    const folderText = window.getPortfolioFolderText ? window.getPortfolioFolderText(folder) : folder;
+    lbCaption.textContent = `${folderText.title} — ${item.name} (${lbState.itemIndex + 1} / ${items.length})`;
   }
 
   if (lbClose) lbClose.addEventListener("click", closeLightbox);
@@ -97,12 +98,28 @@
     const allBtn = document.createElement("button");
     allBtn.type = "button";
     allBtn.className = "filter-pill is-active";
-    allBtn.textContent = "Все";
+    allBtn.textContent = window.tSite ? window.tSite("filter_all") : "Все";
     allBtn.addEventListener("click", () => {
       selectedIds.clear();
       applyFilters();
     });
     filtersEl.appendChild(allBtn);
+
+    const folderTextTargets = [];
+
+    window.addEventListener("siteLangChange", () => {
+      allBtn.textContent = window.tSite ? window.tSite("filter_all") : "Все";
+      folderTextTargets.forEach((item) => {
+        const ft = window.getPortfolioFolderText ? window.getPortfolioFolderText(item.folder) : item.folder;
+        item.pill.textContent = `${ft.title} (${item.count})`;
+        item.titleEl.textContent = ft.title;
+        item.subEl.textContent = ft.subtitle;
+        if (item.emptyEl && window.tSite) {
+          item.emptyEl.textContent = window.tSite("empty_folder");
+        }
+      });
+      if (lbState) renderLightbox();
+    });
 
     function applyFilters() {
       const showAll = selectedIds.size === 0;
@@ -117,12 +134,13 @@
 
     folders.forEach((folder, fIdx) => {
       const items = folder.items || [];
+      const ft = window.getPortfolioFolderText ? window.getPortfolioFolderText(folder) : folder;
 
       // Multi-select filter pill
       const pill = document.createElement("button");
       pill.type = "button";
       pill.className = "filter-pill";
-      pill.textContent = `${folder.title} (${items.length})`;
+      pill.textContent = `${ft.title} (${items.length})`;
       pill.addEventListener("click", () => {
         if (selectedIds.has(folder.id)) {
           selectedIds.delete(folder.id);
@@ -145,11 +163,18 @@
 
       const titleWrap = document.createElement("div");
       titleWrap.className = "folder-title-wrap";
-      titleWrap.innerHTML = `
-        <span class="folder-code">/${folder.id}</span>
-        <h3 class="folder-title">${folder.title}</h3>
-        <p class="folder-sub">${folder.subtitle}</p>
-      `;
+      const codeEl = document.createElement("span");
+      codeEl.className = "folder-code";
+      codeEl.textContent = `/${folder.id}`;
+      const titleEl = document.createElement("h3");
+      titleEl.className = "folder-title";
+      titleEl.textContent = ft.title;
+      const subEl = document.createElement("p");
+      subEl.className = "folder-sub";
+      subEl.textContent = ft.subtitle;
+      titleWrap.appendChild(codeEl);
+      titleWrap.appendChild(titleEl);
+      titleWrap.appendChild(subEl);
 
       const controls = document.createElement("div");
       controls.className = "folder-controls";
@@ -159,11 +184,14 @@
         block.appendChild(head);
         const empty = document.createElement("div");
         empty.className = "empty-folder";
-        empty.textContent = "Раздел в процессе наполнения. Материалы появятся в ближайшее время.";
+        empty.textContent = window.tSite ? window.tSite("empty_folder") : "Раздел в процессе наполнения. Материалы появятся в ближайшее время.";
         block.appendChild(empty);
         stackEl.appendChild(block);
+        folderTextTargets.push({ folder, count: items.length, pill, titleEl, subEl, emptyEl: empty });
         return;
       }
+
+      folderTextTargets.push({ folder, count: items.length, pill, titleEl, subEl, emptyEl: null });
 
       const hasVideo = items.some((it) => it.type === "video");
       const intervalMs = hasVideo ? 6000 : 3000;

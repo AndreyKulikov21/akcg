@@ -22,11 +22,11 @@
       </a>
 
       <nav class="nav" aria-label="Навигация">
-        <a href="#about">Компетенции</a>
-        <a href="#clients">Заказчики</a>
-        <a href="#portfolio">Портфолио</a>
-        <a href="#experience">Опыт</a>
-        <a href="#faq">Вопросы</a>
+        <a href="#about" data-i18n="nav_about">Компетенции</a>
+        <a href="#clients" data-i18n="nav_clients">Заказчики</a>
+        <a href="#portfolio" data-i18n="nav_portfolio">Портфолио</a>
+        <a href="#experience" data-i18n="nav_experience">Опыт</a>
+        <a href="#faq" data-i18n="nav_faq">Вопросы</a>
       </nav>
 
       <div class="header-contacts">
@@ -37,6 +37,10 @@
         <a class="msg-icon msg-max" href="https://max.ru/u/f9LHodD0cOLfjuJGp4LxdESRdBQP5XkdqB2yFtNIIChvxZEJjblmG2RlJdw" target="_blank" rel="noopener" aria-label="MAX" title="MAX: +7-909-138-34-38">
           <svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"><path d="M12.4 3C17.7 3 21.5 6.8 21.5 11.9c0 5.1-3.9 8.8-9.1 8.8-1.4 0-2.7-.2-3.9-.7l-2.9 1.1c-.8.3-1.5-.4-1.2-1.2l.8-2.4C3.9 15.9 3.2 14 3.2 11.9 3.2 6.8 7.1 3 12.4 3zm-.1 4.4c-2.6 0-4.6 2-4.6 4.6 0 1.2.4 2.3 1.1 3.1l-.4 1.3 1.4-.5c.7.4 1.6.6 2.5.6 2.6 0 4.6-2 4.6-4.5 0-2.6-2-4.6-4.6-4.6z"/></svg>
         </a>
+        <div class="lang-switch" role="group" aria-label="Выбор языка / Language">
+          <button type="button" class="lang-btn is-active" data-lang="ru">RU</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
       </div>
     </div>
   </header>
@@ -47,11 +51,11 @@
       <div class="hero-frame">
         <div>
           <h1 class="hero-h1">
-            <span class="coral">АНДРЕЙ КУЛИКОВ</span>
-            <span class="white">CG GENERALIST</span>
+            <span class="coral" data-i18n="hero_name">АНДРЕЙ КУЛИКОВ</span>
+            <span class="white" data-i18n="hero_role">CG GENERALIST</span>
           </h1>
 
-          <p class="hero-copy">
+          <p class="hero-copy" data-i18n="hero_copy">
             Решаю задачи по графике любого уровня — от 2D-анимации до фотореалистичного 3D и VFX.
             Не нужно искать разных специалистов: вы ставите задачу и получаете готовый результат.
           </p>
@@ -62,8 +66,8 @@
         </div>
 
         <div class="hero-actions">
-          <a class="btn btn-coral" href="https://t.me/andrey_kulikov21" target="_blank" rel="noopener">Обсудить задачу →</a>
-          <a class="btn btn-ghost" href="#portfolio">Смотреть работы</a>
+          <a class="btn btn-coral" href="https://t.me/andrey_kulikov21" target="_blank" rel="noopener" data-i18n="hero_cta_primary">Обсудить задачу →</a>
+          <a class="btn btn-ghost" href="#portfolio" data-i18n="hero_cta_works">Смотреть работы</a>
         </div>
       </div>
 
@@ -71,12 +75,12 @@
         <div class="stars" id="heroStars"></div>
         <div class="stage-metrics">
           <div class="metric-item">
-            <div class="metric-val">4+ ГОДА</div>
-            <div class="metric-lbl">В индустрии CG</div>
+            <div class="metric-val" data-i18n="stat_1_val">4+ ГОДА</div>
+            <div class="metric-lbl" data-i18n="stat_1_lbl">В индустрии CG</div>
           </div>
           <div class="metric-item">
-            <div class="metric-val">8+ ЛЕТ</div>
-            <div class="metric-lbl">В дизайне</div>
+            <div class="metric-val" data-i18n="stat_2_val">8+ ЛЕТ</div>
+            <div class="metric-lbl" data-i18n="stat_2_lbl">В дизайне</div>
           </div>
         </div>
       </div>
@@ -88,19 +92,19 @@
     <div class="wrap band-grid">
       <div class="band-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-        <span>Полный CG-пайплайн</span>
+        <span data-i18n="band_1">Полный CG-пайплайн</span>
       </div>
       <div class="band-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-        <span>Работа по договору с ИП</span>
+        <span data-i18n="band_2">Работа по договору с ИП</span>
       </div>
       <div class="band-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-        <span>Удалённо из любой точки</span>
+        <span data-i18n="band_3">Удалённо из любой точки</span>
       </div>
       <div class="band-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-        <span>AI-ускорение продакшна</span>
+        <span data-i18n="band_4">AI-ускорение продакшна</span>
       </div>
     </div>
   </div>
@@ -108,45 +112,45 @@
   <!-- Section: About & Competencies -->
   <section class="section" id="about">
     <div class="wrap">
-      <p class="kicker">Компетенции и стек</p>
-      <h2 class="h2">Инструменты и подход</h2>
-      <p class="lead-sub">
+      <p class="kicker" data-i18n="about_kicker">Компетенции и стек</p>
+      <h2 class="h2" data-i18n="about_h2">Инструменты и подход</h2>
+      <p class="lead-sub" data-i18n="about_sub">
         Дипломированный художник визуальных эффектов (программа «Моушн-дизайн и основы VFX»).
         Сочетаю инженерную точность реального производства с художественной подачей.
       </p>
 
       <div class="who-grid-2">
         <article class="who">
-          <div class="who-tag">01 · 3D &amp; Hard Surface</div>
-          <h3>Blender и Houdini</h3>
-          <p>Полигональное и процедурное моделирование, сложный Hard Surface, UV-развёртка, процедурный шейдинг, физически корректный рендеринг (Cycles / Eevee, Karma / Mantra) и анимация механизмов.</p>
+          <div class="who-tag" data-i18n="comp_1_tag">01 · 3D &amp; Hard Surface</div>
+          <h3 data-i18n="comp_1_h3">Blender и Houdini</h3>
+          <p data-i18n="comp_1_p">Полигональное и процедурное моделирование, сложный Hard Surface, UV-развёртка, процедурный шейдинг, физически корректный рендеринг (Cycles / Eevee, Karma / Mantra) и анимация механизмов.</p>
         </article>
 
         <article class="who">
-          <div class="who-tag">02 · Моушн-дизайн и VFX</div>
-          <h3>After Effects и Premiere Pro</h3>
-          <p>Рекламная и презентационная 2D/3D-анимация, инфографика, композитинг, интеграция 3D-элементов в видео, кеинг, трекинг, сведение шотов и цветокоррекция.</p>
+          <div class="who-tag" data-i18n="comp_2_tag">02 · Моушн-дизайн и VFX</div>
+          <h3 data-i18n="comp_2_h3">After Effects и Premiere Pro</h3>
+          <p data-i18n="comp_2_p">Рекламная и презентационная 2D/3D-анимация, инфографика, композитинг, интеграция 3D-элементов в видео, кеинг, трекинг, сведение шотов и цветокоррекция.</p>
         </article>
 
         <article class="who pro">
-          <div class="who-tag">03 · Инженерная точность</div>
-          <h3>Чертежи, масштабы и 3D-печать</h3>
-          <p>Опыт работы на реальном производстве рекламы и конструкций: чтение инженерных чертежей и схем, строгое соблюдение масштабов, пропорций и физических допусков.</p>
+          <div class="who-tag" data-i18n="comp_3_tag">03 · Инженерная точность</div>
+          <h3 data-i18n="comp_3_h3">Чертежи, масштабы и 3D-печать</h3>
+          <p data-i18n="comp_3_p">Опыт работы на реальном производстве рекламы и конструкций: чтение инженерных чертежей и схем, строгое соблюдение масштабов, пропорций и физических допусков.</p>
         </article>
 
         <article class="who pro">
-          <div class="who-tag">04 · Генеративный ИИ</div>
-          <h3>AI-пайплайн в CG</h3>
-          <p>Stable Diffusion, Midjourney, Kling AI, ChatGPT и Gemini: генерация сложных фонов, текстур, концепт-артов и раскадровок для многократного ускорения производства.</p>
+          <div class="who-tag" data-i18n="comp_4_tag">04 · Генеративный ИИ</div>
+          <h3 data-i18n="comp_4_h3">AI-пайплайн в CG</h3>
+          <p data-i18n="comp_4_p">Stable Diffusion, Midjourney, Kling AI, ChatGPT и Gemini: генерация сложных фонов, текстур, концепт-артов и раскадровок для многократного ускорения производства.</p>
         </article>
       </div>
 
       <div class="who-support">
         <div>
-          <h3>Графика и допечатная подготовка</h3>
-          <p>Adobe Photoshop, Adobe Illustrator, CorelDRAW — пост-обработка рендеров, matte painting, подготовка текстурных карт, векторная графика и чертёжная документация.</p>
+          <h3 data-i18n="support_h3">Графика и допечатная подготовка</h3>
+          <p data-i18n="support_p">Adobe Photoshop, Adobe Illustrator, CorelDRAW — пост-обработка рендеров, matte painting, подготовка текстурных карт, векторная графика и чертёжная документация.</p>
         </div>
-        <a class="btn btn-coral btn-sm" href="#portfolio">Смотреть кейсы</a>
+        <a class="btn btn-coral btn-sm" href="#portfolio" data-i18n="support_btn">Смотреть кейсы</a>
       </div>
     </div>
   </section>
@@ -154,16 +158,16 @@
   <!-- Section: Workflow / Value Memo Cards -->
   <section class="section" style="padding-top: 0;">
     <div class="wrap">
-      <p class="kicker">Форматы задач</p>
-      <h2 class="h2">С чем можно обратиться</h2>
+      <p class="kicker" data-i18n="memo_kicker">Форматы задач</p>
+      <h2 class="h2" data-i18n="memo_h2">С чем можно обратиться</h2>
       <div class="cards">
         <article class="memo-card">
           <div class="memo-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
           </div>
           <div class="memo-body">
-            <h3>Продуктовый 3D</h3>
-            <p>Фотореалистичные рендеры товаров, упаковок, техники и медикаментов для маркетплейсов и рекламы.</p>
+            <h3 data-i18n="memo_1_h3">Продуктовый 3D</h3>
+            <p data-i18n="memo_1_p">Фотореалистичные рендеры товаров, упаковок, техники и медикаментов для маркетплейсов и рекламы.</p>
           </div>
         </article>
 
@@ -172,8 +176,8 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
           </div>
           <div class="memo-body">
-            <h3>Промышленность и механизмы</h3>
-            <p>Технические макеты узлов под 3D-печать, судостроение, архитектурные карты и анимация сборки.</p>
+            <h3 data-i18n="memo_2_h3">Промышленность и механизмы</h3>
+            <p data-i18n="memo_2_p">Технические макеты узлов под 3D-печать, судостроение, архитектурные карты и анимация сборки.</p>
           </div>
         </article>
 
@@ -182,8 +186,8 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
           </div>
           <div class="memo-body">
-            <h3>Моушн и YouTube / Шоу</h3>
-            <p>Динамическая инфографика, анимация логотипов, графика для экранов мероприятий и каналов-миллионников.</p>
+            <h3 data-i18n="memo_3_h3">Моушн и YouTube / Шоу</h3>
+            <p data-i18n="memo_3_p">Динамическая инфографика, анимация логотипов, графика для экранов мероприятий и каналов-миллионников.</p>
           </div>
         </article>
       </div>
@@ -193,50 +197,50 @@
   <!-- Section: Clients & Projects -->
   <section class="section" id="clients" style="padding-top: 0;">
     <div class="wrap">
-      <p class="kicker">Опыт с крупными брендами</p>
-      <h2 class="h2">Заказчики и проекты</h2>
+      <p class="kicker" data-i18n="clients_kicker">Опыт с крупными брендами</p>
+      <h2 class="h2" data-i18n="clients_h2">Заказчики и проекты</h2>
     </div>
 
     <div class="wrap proof-grid">
       <article class="proof">
-        <h3>Yandex Cloud</h3>
+        <h3 data-i18n="cl_yandex_h3">Yandex Cloud</h3>
         <div class="proof-logo"><img src="./logo_proj/Yandex_Cloud.png" alt="Yandex Cloud" loading="lazy"></div>
-        <p>Технические 3D-макеты механизмов.</p>
+        <p data-i18n="cl_yandex_p">Технические 3D-макеты механизмов.</p>
       </article>
       <article class="proof">
-        <h3>ВДНХ</h3>
+        <h3 data-i18n="cl_vdnh_h3">ВДНХ</h3>
         <div class="proof-logo"><img src="./logo_proj/вднх.jpg" alt="ВДНХ" loading="lazy"></div>
-        <p>3D-модели для физической карты.</p>
+        <p data-i18n="cl_vdnh_p">3D-модели для физической карты.</p>
       </article>
       <article class="proof">
-        <h3>Третьяковская галерея</h3>
+        <h3 data-i18n="cl_tret_h3">Третьяковская галерея</h3>
         <div class="proof-logo"><img src="./logo_proj/третьяковская_галерея.jpeg" alt="Третьяковская галерея" loading="lazy"></div>
-        <p>3D-моделирование для экспозиции.</p>
+        <p data-i18n="cl_tret_p">3D-моделирование для экспозиции.</p>
       </article>
       <article class="proof">
-        <h3>Музей транспорта Москвы</h3>
+        <h3 data-i18n="cl_museum_h3">Музей транспорта Москвы</h3>
         <div class="proof-logo"><img src="./logo_proj/музей_транспорта_москвы.png" alt="Музей транспорта Москвы" loading="lazy"></div>
-        <p>3D-макеты экспонатов музея.</p>
+        <p data-i18n="cl_museum_p">3D-макеты экспонатов музея.</p>
       </article>
       <article class="proof">
-        <h3>Герофарм</h3>
+        <h3 data-i18n="cl_gero_h3">Герофарм</h3>
         <div class="proof-logo"><img src="./logo_proj/герофарм.svg" alt="Герофарм" loading="lazy"></div>
-        <p>Продуктовая 3D/2D визуализация.</p>
+        <p data-i18n="cl_gero_p">Продуктовая 3D/2D визуализация.</p>
       </article>
       <article class="proof">
-        <h3>Petya English</h3>
+        <h3 data-i18n="cl_petya_h3">Petya English</h3>
         <div class="proof-logo"><img src="./logo_proj/petya.png" alt="Petya English" loading="lazy"></div>
-        <p>YouTube канал Petya English, &gt;8 млн подписчиков.</p>
+        <p data-i18n="cl_petya_p">YouTube канал Petya English, &gt;8 млн подписчиков.</p>
       </article>
       <article class="proof">
-        <h3>Студент года 2024</h3>
+        <h3 data-i18n="cl_stud_h3">Студент года 2024</h3>
         <div class="proof-logo"><img src="./logo_proj/студент_года.jpg" alt="Студент года 2024" loading="lazy"></div>
-        <p>Графическое оформление премии.</p>
+        <p data-i18n="cl_stud_p">Графическое оформление премии.</p>
       </article>
       <article class="proof">
-        <h3>Росвидео</h3>
+        <h3 data-i18n="cl_ros_h3">Росвидео</h3>
         <div class="proof-logo"><img src="./logo_proj/росвидео.png" alt="Росвидео" loading="lazy"></div>
-        <p>2D/3D-графика, проморолики и моушн-дизайн.</p>
+        <p data-i18n="cl_ros_p">2D/3D-графика, проморолики и моушн-дизайн.</p>
       </article>
     </div>
   </section>
@@ -244,8 +248,8 @@
   <!-- Section: Portfolio Folder Carousels -->
   <section class="section" id="portfolio">
     <div class="wrap">
-      <p class="kicker">Портфолио по папкам</p>
-      <h2 class="h2">Мои работы</h2>
+      <p class="kicker" data-i18n="port_kicker">Портфолио по папкам</p>
+      <h2 class="h2" data-i18n="port_h2">Мои работы</h2>
 
       <div class="folder-filters" id="portfolioFilters"></div>
       <div class="portfolio-stack" id="portfolioStack"></div>
@@ -255,44 +259,44 @@
   <!-- Section: Experience & Education -->
   <section class="section" id="experience">
     <div class="wrap">
-      <p class="kicker">Бэкграунд</p>
-      <h2 class="h2">Опыт работы и образование</h2>
+      <p class="kicker" data-i18n="exp_kicker">Бэкграунд</p>
+      <h2 class="h2" data-i18n="exp_h2">Опыт работы и образование</h2>
 
       <div class="exp-grid">
         <article class="exp-card is-highlight">
-          <div class="exp-period">2025 - н.в.</div>
-          <h3>CG Specialist / 3D-дженералист</h3>
-          <div class="exp-place">Фриланс · Проектная работа</div>
+          <div class="exp-period" data-i18n="exp_1_period">2025 - н.в.</div>
+          <h3 data-i18n="exp_1_h3">CG Specialist / 3D-дженералист</h3>
+          <div class="exp-place" data-i18n="exp_1_place">Фриланс · Проектная работа</div>
           <ul class="exp-list">
-            <li>Получил соцконтракт, обновил рабочую станцию и перешёл на фриланс.</li>
-            <li>Полгода делал графику для YouTube-блогера с 8+ млн подписчиков (Petya English).</li>
-            <li>Графика для рок-мюзикла на льду «Ассоль» и премии «Студент года 2024».</li>
-            <li>3D-модели для физической карты ВДНХ, Третьяковской галереи, Музея транспорта Москвы и Московской судостроительной верфи.</li>
-            <li>Проекты для Yandex Cloud, «Герофарм» и десятков других заказчиков.</li>
+            <li data-i18n="exp_1_li1">Получил соцконтракт, обновил рабочую станцию и перешёл на фриланс.</li>
+            <li data-i18n="exp_1_li2">Полгода делал графику для YouTube-блогера с 8+ млн подписчиков (Petya English).</li>
+            <li data-i18n="exp_1_li3">Графика для рок-мюзикла на льду «Ассоль» и премии «Студент года 2024».</li>
+            <li data-i18n="exp_1_li4">3D-модели для физической карты ВДНХ, Третьяковской галереи, Музея транспорта Москвы и Московской судостроительной верфи.</li>
+            <li data-i18n="exp_1_li5">Проекты для Yandex Cloud, «Герофарм» и десятков других заказчиков.</li>
           </ul>
         </article>
 
         <article class="exp-card">
-          <div class="exp-period">2 года в продакшне (2023 — 2025)</div>
-          <h3>Motion Designer / CG Generalist</h3>
-          <div class="exp-place">Видеопродакшн «Росвидео»</div>
+          <div class="exp-period" data-i18n="exp_2_period">2 года в продакшне (2023 — 2025)</div>
+          <h3 data-i18n="exp_2_h3">Motion Designer / CG Generalist</h3>
+          <div class="exp-place" data-i18n="exp_2_place">Видеопродакшн «Росвидео»</div>
           <ul class="exp-list">
-            <li>Графика в рекламу и проморолики для Роснефть, Сибур, IEK, Penoplex, Газпром и нацпроекта «Национальность.ру».</li>
-            <li>Моделирование, процедурный шейдинг, свет и рендеринг сцен в Blender.</li>
-            <li>Композитинг, трекинг, интеграция 3D в видео и постобработка в After Effects и Premiere Pro.</li>
-            <li>Разработка визуальных концептов и раскадровок с помощью Midjourney и Stable Diffusion.</li>
+            <li data-i18n="exp_2_li1">Графика в рекламу и проморолики для Роснефть, Сибур, IEK, Penoplex, Газпром и нацпроекта «Национальность.ру».</li>
+            <li data-i18n="exp_2_li2">Моделирование, процедурный шейдинг, свет и рендеринг сцен в Blender.</li>
+            <li data-i18n="exp_2_li3">Композитинг, трекинг, интеграция 3D в видео и постобработка в After Effects и Premiere Pro.</li>
+            <li data-i18n="exp_2_li4">Разработка визуальных концептов и раскадровок с помощью Midjourney и Stable Diffusion.</li>
           </ul>
         </article>
 
         <article class="exp-card">
-          <div class="exp-period">Образование и курсы</div>
-          <h3>Профильная подготовка</h3>
-          <div class="exp-place">Вятский ГАТУ · Повышение квалификации</div>
+          <div class="exp-period" data-i18n="exp_3_period">Образование и курсы</div>
+          <h3 data-i18n="exp_3_h3">Профильная подготовка</h3>
+          <div class="exp-place" data-i18n="exp_3_place">Вятский ГАТУ · Повышение квалификации</div>
           <ul class="exp-list">
-            <li><strong>Диплом «Художник визуальных эффектов»</strong> — Моушн-дизайн и основы VFX.</li>
-            <li><strong>Высшее образование:</strong> Вятский ГАТУ (2023), специальность «Менеджмент».</li>
-            <li><strong>Вольница:</strong> BLNDR v 4.0 и HOUDINI x BLENDER.</li>
-            <li><strong>Родион Жабрев:</strong> курс Easy Houdini.</li>
+            <li data-i18n="exp_3_li1">Диплом «Художник визуальных эффектов» — Моушн-дизайн и основы VFX.</li>
+            <li data-i18n="exp_3_li2">Высшее образование: Вятский ГАТУ (2023), специальность «Менеджмент».</li>
+            <li data-i18n="exp_3_li3">Вольница: BLNDR v 4.0 и HOUDINI x BLENDER.</li>
+            <li data-i18n="exp_3_li4">Родион Жабрев: курс Easy Houdini.</li>
           </ul>
         </article>
       </div>
@@ -302,21 +306,21 @@
   <!-- Section: FAQ -->
   <section class="section" id="faq" style="padding-top: 0;">
     <div class="wrap">
-      <p class="kicker">Частые вопросы</p>
-      <h2 class="h2">Вопросы по сотрудничеству</h2>
+      <p class="kicker" data-i18n="faq_kicker">Частые вопросы</p>
+      <h2 class="h2" data-i18n="faq_h2">Вопросы по сотрудничеству</h2>
 
       <div class="faq-list">
         <details class="faq-item">
-          <summary>В каком формате вы работаете?</summary>
-          <p>Работаю удалённо (г. Киров) с заказчиками по всей России и за рубежом — как на проектной основе, так и в формате постоянного сотрудничества со студиями и брендами.</p>
+          <summary data-i18n="faq_1_q">В каком формате вы работаете?</summary>
+          <p data-i18n="faq_1_a">Работаю удалённо с заказчиками по всей России и за рубежом — как на проектной основе, так и в формате постоянного сотрудничества со студиями и брендами.</p>
         </details>
         <details class="faq-item">
-          <summary>Можете ли работать по инженерным чертежам и под 3D-печать?</summary>
-          <p>Да, у меня есть опыт работы на реальном производстве рекламы и конструкций: читаю чертежи и схемы, строго соблюдаю масштабы, допуски и готовлю модели под печать (в том числе для Яндекс Cloud, ВДНХ и Музея транспорта Москвы).</p>
+          <summary data-i18n="faq_2_q">Можете ли работать по инженерным чертежам и под 3D-печать?</summary>
+          <p data-i18n="faq_2_a">Да, у меня есть опыт работы на реальном производстве рекламы и конструкций: читаю чертежи и схемы, строго соблюдаю масштабы, допуски и готовлю модели под печать (в том числе для Yandex Cloud, ВДНХ и Музея транспорта Москвы).</p>
         </details>
         <details class="faq-item">
-          <summary>Какие программы входят в ваш основной пайплайн?</summary>
-          <p>3D и процедурка: Blender, Houdini. Моушн и композитинг: After Effects, Premiere Pro. Растр/вектор: Photoshop, Illustrator, CorelDRAW. AI-инструменты: Stable Diffusion, Midjourney, Kling AI.</p>
+          <summary data-i18n="faq_3_q">Какие программы входят в ваш основной пайплайн?</summary>
+          <p data-i18n="faq_3_a">3D и процедурка: Blender, Houdini. Моушн и композитинг: After Effects, Premiere Pro. Растр/вектор: Photoshop, Illustrator, CorelDRAW. AI-инструменты: Stable Diffusion, Midjourney, Kling AI.</p>
         </details>
       </div>
     </div>
@@ -325,13 +329,13 @@
   <!-- Final CTA -->
   <section class="cta-box" id="contact">
     <div class="wrap">
-      <p class="kicker">Связаться со мной</p>
-      <h2 class="cta-h2">Обсудим ваш проект</h2>
-      <p class="cta-sub">
+      <p class="kicker" data-i18n="cta_kicker">Связаться со мной</p>
+      <h2 class="cta-h2" data-i18n="cta_h2">Обсудим ваш проект</h2>
+      <p class="cta-sub" data-i18n="cta_sub">
         Напишите в Telegram или на почту — пришлите бриф, референсы или задачу, и я предложу оптимальный пайплайн и сроки.
       </p>
       <div class="cta-buttons">
-        <a class="btn btn-coral" href="https://t.me/andrey_kulikov21" target="_blank" rel="noopener">Telegram @andrey_kulikov21</a>
+        <a class="btn btn-coral" href="https://t.me/andrey_kulikov21" target="_blank" rel="noopener" data-i18n="cta_tg">Telegram @andrey_kulikov21</a>
         <a class="btn btn-ghost" href="mailto:ak_des@mail.ru">ak_des@mail.ru</a>
         <a class="btn btn-ghost" href="tel:+79091383438">+7 (909) 138-34-38</a>
       </div>
@@ -342,27 +346,26 @@
   <footer>
     <div class="wrap">
       <div class="foot-top">
-        <a class="foot-brand" href="#top">ANDREY KULIKOV · CG GENERALIST</a>
+        <a class="foot-brand" href="#top" data-i18n="foot_brand">ANDREY KULIKOV · CG GENERALIST</a>
         <div class="foot-links">
           <a href="https://t.me/andrey_kulikov21" target="_blank" rel="noopener">@andrey_kulikov21</a>
           <a href="mailto:ak_des@mail.ru">ak_des@mail.ru</a>
-          <a href="#portfolio">Портфолио</a>
+          <a href="#portfolio" data-i18n="foot_portfolio">Портфолио</a>
         </div>
       </div>
       <div class="legal">
         <div>
-          <strong>Специалист</strong>
-          Андрей Куликов · CG Generalist / 3D &amp; Motion<br>
-          г. Киров · Удалённая работа по РФ и миру
+          <strong data-i18n="foot_col1_title">Специалист</strong>
+          <span data-i18n="foot_col1_body" data-i18n-html>Андрей Куликов · CG Generalist / 3D &amp; Motion<br>Удалённая работа по РФ и миру</span>
         </div>
         <div>
-          <strong>Контакты</strong>
+          <strong data-i18n="foot_col2_title">Контакты</strong>
           Telegram: @andrey_kulikov21<br>
           Email: ak_des@mail.ru<br>
           Телефон: +7 (909) 138-34-38
         </div>
         <div>
-          <strong>Основной стек</strong>
+          <strong data-i18n="foot_col3_title">Основной стек</strong>
           Blender · Houdini · After Effects<br>
           Premiere Pro · Photoshop · Illustrator<br>
           Stable Diffusion · Midjourney · Kling AI
@@ -387,6 +390,7 @@
   </div>
 
   <script src="./portfolio-data.js"></script>
+  <script src="./i18n.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>
