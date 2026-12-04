@@ -2,7 +2,7 @@
 
 $folders = @(
   @{ id = "simulatoin"; title = "Симуляции (Houdini)"; subtitle = "Процедурные эффекты, физика и динамические симуляции" },
-  @{ id = "3d_modeling"; title = "3D-моделирование"; subtitle = "Hard Surface, архитектура, техника и продуктовые ассеты в Blender" },
+  @{ id = "3d_modeling"; title = "3D-моделирование"; subtitle = "Hard surface, архитектура, техника и продуктовые ассеты в Blender и Houdini" },
   @{ id = "3d_animation"; title = "3D-анимация"; subtitle = "Рекламные ролики, анимация механизмов, промышленные и шоу-шоты" },
   @{ id = "product_design"; title = "Продуктовый дизайн"; subtitle = "Визуализация товаров, упаковки, техники и рендеры для брендов" },
   @{ id = "logo_animation"; title = "Анимация логотипов"; subtitle = "Интро, аутро и динамические заставки для брендов и YouTube-каналов" },

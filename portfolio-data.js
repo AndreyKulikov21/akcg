@@ -141,7 +141,7 @@
                       }
                   ],
         "id":  "3d_modeling",
-        "subtitle":  "Hard Surface, архитектура, техника и продуктовые ассеты в Blender"
+        "subtitle":  "Hard surface, архитектура, техника и продуктовые ассеты в Blender и Houdini"
     },
     {
         "title":  "3D-анимация",

@@ -760,6 +760,8 @@ a {
   font-weight: 700;
   font-size: 13px;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  flex-shrink: 0;
   color: var(--text);
   background: var(--ink);
   border: 1px solid var(--line);
