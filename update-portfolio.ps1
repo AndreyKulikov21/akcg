@@ -40,6 +40,12 @@ $json = $result | ConvertTo-Json -Depth 4
 "window.PORTFOLIO_FOLDERS = $json;" | Out-File -FilePath (Join-Path $root "portfolio-data.js") -Encoding utf8
 Write-Host "portfolio-data.js updated!" -ForegroundColor Green
 
+$ver = [int][double]::Parse((Get-Date -UFormat %s))
+$indexPath = Join-Path $root "index.html"
+$html = Get-Content -Path $indexPath -Raw -Encoding UTF8
+$html = $html -replace 'portfolio-data\.js(\?v=\d+)?', "portfolio-data.js?v=$ver"
+$html | Out-File -Path $indexPath -Encoding utf8 -NoNewline
+
 Set-Location $root
 git add .
 git commit -m "Update portfolio"
