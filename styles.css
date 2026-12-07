@@ -628,7 +628,7 @@ a {
 }
 
 .marquee-logo-box {
-  background: rgba(255, 255, 255, 0.94);
+  background: #ffffff;
   border-radius: 10px;
   height: 46px;
   min-width: 104px;
@@ -646,8 +646,6 @@ a {
   height: auto;
   object-fit: contain;
   display: block;
-  filter: grayscale(1) contrast(1.25);
-  opacity: 0.92;
 }
 
 .proof-grid {
