@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=3">
+  <link rel="stylesheet" href="./styles.css?v=5">
 </head>
 <body id="top">
 
@@ -22,10 +22,9 @@
       </a>
 
       <nav class="nav" aria-label="Навигация">
-        <a href="#about" data-i18n="nav_about">Компетенции</a>
         <a href="#clients" data-i18n="nav_clients">Заказчики</a>
+        <a href="#about" data-i18n="nav_about">Компетенции</a>
         <a href="#portfolio" data-i18n="nav_portfolio">Портфолио</a>
-        <a href="#experience" data-i18n="nav_experience">Опыт</a>
         <a href="#faq" data-i18n="nav_faq">Вопросы</a>
       </nav>
 
@@ -112,6 +111,35 @@
     </div>
   </div>
 
+  <!-- Section: Clients Marquee (moved right under format badges) -->
+  <section class="section clients-band" id="clients">
+    <div class="wrap">
+      <p class="kicker" data-i18n="clients_kicker">Опыт с крупными брендами</p>
+      <h2 class="h2" data-i18n="clients_h2">Заказчики и проекты</h2>
+    </div>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item"><span class="marquee-logo-box"><img src="./logo_proj/Yandex_Cloud.png" alt="Yandex Cloud"></span></span>
+        <span class="marquee-item"><span class="marquee-logo-box"><img src="./logo_proj/вднх.jpg" alt="ВДНХ"></span></span>
+        <span class="marquee-item"><span class="marquee-logo-box"><img src="./logo_proj/третьяковская_галерея.jpeg" alt="Третьяковская галерея"></span></span>
+        <span class="marquee-item"><span class="marquee-logo-box"><img src="./logo_proj/музей_транспорта_москвы.png" alt="Музей транспорта Москвы"></span></span>
+        <span class="marquee-item"><span class="marquee-logo-box"><img src="./logo_proj/герофарм.svg" alt="Герофарм"></span></span>
+        <span class="marquee-item"><span class="marquee-logo-box"><img src="./logo_proj/petya.png" alt="Petya English"></span></span>
+        <span class="marquee-item"><span class="marquee-logo-box"><img src="./logo_proj/студент_года.jpg" alt="Студент года 2024"></span></span>
+        <span class="marquee-item"><span class="marquee-logo-box"><img src="./logo_proj/росвидео.png" alt="Росвидео"></span></span>
+        <span class="marquee-item"><span class="marquee-logo-box"><img src="./logo_proj/Yandex_Cloud.png" alt="Yandex Cloud"></span></span>
+        <span class="marquee-item"><span class="marquee-logo-box"><img src="./logo_proj/вднх.jpg" alt="ВДНХ"></span></span>
+        <span class="marquee-item"><span class="marquee-logo-box"><img src="./logo_proj/третьяковская_галерея.jpeg" alt="Третьяковская галерея"></span></span>
+        <span class="marquee-item"><span class="marquee-logo-box"><img src="./logo_proj/музей_транспорта_москвы.png" alt="Музей транспорта Москвы"></span></span>
+        <span class="marquee-item"><span class="marquee-logo-box"><img src="./logo_proj/герофарм.svg" alt="Герофарм"></span></span>
+        <span class="marquee-item"><span class="marquee-logo-box"><img src="./logo_proj/petya.png" alt="Petya English"></span></span>
+        <span class="marquee-item"><span class="marquee-logo-box"><img src="./logo_proj/студент_года.jpg" alt="Студент года 2024"></span></span>
+        <span class="marquee-item"><span class="marquee-logo-box"><img src="./logo_proj/росвидео.png" alt="Росвидео"></span></span>
+      </div>
+    </div>
+  </section>
+
   <!-- Section: About & Competencies -->
   <section class="section" id="about">
     <div class="wrap">
@@ -197,112 +225,16 @@
     </div>
   </section>
 
-  <!-- Section: Clients & Projects -->
-  <section class="section" id="clients" style="padding-top: 0;">
-    <div class="wrap">
-      <p class="kicker" data-i18n="clients_kicker">Опыт с крупными брендами</p>
-      <h2 class="h2" data-i18n="clients_h2">Заказчики и проекты</h2>
-    </div>
-
-    <div class="wrap proof-grid">
-      <article class="proof">
-        <h3 data-i18n="cl_yandex_h3">Yandex Cloud</h3>
-        <div class="proof-logo"><img src="./logo_proj/Yandex_Cloud.png" alt="Yandex Cloud" loading="lazy"></div>
-        <p data-i18n="cl_yandex_p">Технические 3D-макеты механизмов.</p>
-      </article>
-      <article class="proof">
-        <h3 data-i18n="cl_vdnh_h3">ВДНХ</h3>
-        <div class="proof-logo"><img src="./logo_proj/вднх.jpg" alt="ВДНХ" loading="lazy"></div>
-        <p data-i18n="cl_vdnh_p">3D-модели для физической карты.</p>
-      </article>
-      <article class="proof">
-        <h3 data-i18n="cl_tret_h3">Третьяковская галерея</h3>
-        <div class="proof-logo"><img src="./logo_proj/третьяковская_галерея.jpeg" alt="Третьяковская галерея" loading="lazy"></div>
-        <p data-i18n="cl_tret_p">3D-моделирование для экспозиции.</p>
-      </article>
-      <article class="proof">
-        <h3 data-i18n="cl_museum_h3">Музей транспорта Москвы</h3>
-        <div class="proof-logo"><img src="./logo_proj/музей_транспорта_москвы.png" alt="Музей транспорта Москвы" loading="lazy"></div>
-        <p data-i18n="cl_museum_p">3D-макеты экспонатов музея.</p>
-      </article>
-      <article class="proof">
-        <h3 data-i18n="cl_gero_h3">Герофарм</h3>
-        <div class="proof-logo"><img src="./logo_proj/герофарм.svg" alt="Герофарм" loading="lazy"></div>
-        <p data-i18n="cl_gero_p">Продуктовая 3D/2D визуализация.</p>
-      </article>
-      <article class="proof">
-        <h3 data-i18n="cl_petya_h3">Petya English</h3>
-        <div class="proof-logo"><img src="./logo_proj/petya.png" alt="Petya English" loading="lazy"></div>
-        <p data-i18n="cl_petya_p">YouTube канал Petya English, &gt;8 млн подписчиков.</p>
-      </article>
-      <article class="proof">
-        <h3 data-i18n="cl_stud_h3">Студент года 2024</h3>
-        <div class="proof-logo"><img src="./logo_proj/студент_года.jpg" alt="Студент года 2024" loading="lazy"></div>
-        <p data-i18n="cl_stud_p">Графическое оформление премии.</p>
-      </article>
-      <article class="proof">
-        <h3 data-i18n="cl_ros_h3">Росвидео</h3>
-        <div class="proof-logo"><img src="./logo_proj/росвидео.png" alt="Росвидео" loading="lazy"></div>
-        <p data-i18n="cl_ros_p">2D/3D-графика, проморолики и моушн-дизайн.</p>
-      </article>
-    </div>
-  </section>
-
-  <!-- Section: Portfolio Folder Carousels -->
+  <!-- Section: Portfolio Justified Wall -->
   <section class="section" id="portfolio">
     <div class="wrap">
       <p class="kicker" data-i18n="port_kicker">Портфолио по папкам</p>
       <h2 class="h2" data-i18n="port_h2">Мои работы</h2>
 
       <div class="folder-filters" id="portfolioFilters"></div>
-      <div class="portfolio-stack" id="portfolioStack"></div>
     </div>
-  </section>
-
-  <!-- Section: Experience & Education -->
-  <section class="section" id="experience">
-    <div class="wrap">
-      <p class="kicker" data-i18n="exp_kicker">Бэкграунд</p>
-      <h2 class="h2" data-i18n="exp_h2">Опыт работы и образование</h2>
-
-      <div class="exp-grid">
-        <article class="exp-card is-highlight">
-          <div class="exp-period" data-i18n="exp_1_period">2025 - н.в.</div>
-          <h3 data-i18n="exp_1_h3">CG Specialist / 3D-дженералист</h3>
-          <div class="exp-place" data-i18n="exp_1_place">Фриланс · Проектная работа</div>
-          <ul class="exp-list">
-            <li data-i18n="exp_1_li1">Получил соцконтракт, обновил рабочую станцию и перешёл на фриланс.</li>
-            <li data-i18n="exp_1_li2">Полгода делал графику для YouTube-блогера с 8+ млн подписчиков (Petya English).</li>
-            <li data-i18n="exp_1_li3">Графика для рок-мюзикла на льду «Ассоль» и премии «Студент года 2024».</li>
-            <li data-i18n="exp_1_li4">3D-модели для физической карты ВДНХ, Третьяковской галереи, Музея транспорта Москвы и Московской судостроительной верфи.</li>
-            <li data-i18n="exp_1_li5">Проекты для Yandex Cloud, «Герофарм» и десятков других заказчиков.</li>
-          </ul>
-        </article>
-
-        <article class="exp-card">
-          <div class="exp-period" data-i18n="exp_2_period">2 года в продакшне (2023 — 2025)</div>
-          <h3 data-i18n="exp_2_h3">Motion Designer / CG Generalist</h3>
-          <div class="exp-place" data-i18n="exp_2_place">Видеопродакшн «Росвидео»</div>
-          <ul class="exp-list">
-            <li data-i18n="exp_2_li1">Графика в рекламу и проморолики для Роснефть, Сибур, IEK, Penoplex, Газпром и нацпроекта «Национальность.ру».</li>
-            <li data-i18n="exp_2_li2">Моделирование, процедурный шейдинг, свет и рендеринг сцен в Blender.</li>
-            <li data-i18n="exp_2_li3">Композитинг, трекинг, интеграция 3D в видео и постобработка в After Effects и Premiere Pro.</li>
-            <li data-i18n="exp_2_li4">Разработка визуальных концептов и раскадровок с помощью Midjourney и Stable Diffusion.</li>
-          </ul>
-        </article>
-
-        <article class="exp-card">
-          <div class="exp-period" data-i18n="exp_3_period">Образование и курсы</div>
-          <h3 data-i18n="exp_3_h3">Профильная подготовка</h3>
-          <div class="exp-place" data-i18n="exp_3_place">Вятский ГАТУ · Повышение квалификации</div>
-          <ul class="exp-list">
-            <li data-i18n="exp_3_li1">Диплом «Художник визуальных эффектов» — Моушн-дизайн и основы VFX.</li>
-            <li data-i18n="exp_3_li2">Высшее образование: Вятский ГАТУ (2023), специальность «Менеджмент».</li>
-            <li data-i18n="exp_3_li3">Вольница: BLNDR v 4.0 и HOUDINI x BLENDER.</li>
-            <li data-i18n="exp_3_li4">Родион Жабрев: курс Easy Houdini.</li>
-          </ul>
-        </article>
-      </div>
+    <div class="portfolio-wall-wrap">
+      <div class="portfolio-grid" id="portfolioGrid"></div>
     </div>
   </section>
 
@@ -392,7 +324,7 @@
     </button>
   </div>
 
-  <script src="./portfolio-data.js?v=1796427902"></script>
+  <script src="./portfolio-data.js?v=1796652109"></script>
   <script src="./i18n.js?v=4"></script>
   <script src="./app.js?v=4"></script>
 </body>
