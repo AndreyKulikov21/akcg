@@ -228,11 +228,22 @@
     filterButtons.forEach(({ folder, btn }) => {
       btn.classList.toggle("is-active", selectedIds.has(folder.id));
     });
-    visibleWorks = showAll ? allWorks.slice() : allWorks.filter((w) => selectedIds.has(w.folderId));
 
-    // Pause videos that are filtered out
+    const filtered = showAll ? allWorks : allWorks.filter((w) => selectedIds.has(w.folderId));
+    const seen = new Set();
+    visibleWorks = [];
+    filtered.forEach((w) => {
+      const key = `${w.item.type}::${w.item.name.toLowerCase()}`;
+      if (!seen.has(key)) {
+        seen.add(key);
+        visibleWorks.push(w);
+      }
+    });
+
+    const visibleSet = new Set(visibleWorks);
+    // Pause videos that are filtered out or deduplicated
     allWorks.forEach((w) => {
-      if (!showAll && !selectedIds.has(w.folderId)) {
+      if (!visibleSet.has(w)) {
         const v = w.tile.querySelector("video");
         if (v) v.pause();
       }
