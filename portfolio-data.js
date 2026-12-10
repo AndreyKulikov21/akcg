@@ -13,6 +13,11 @@
                           "src":  "./simulatoin/Pyro_02.mp4"
                       },
                       {
+                          "name":  "pyro_rbd_01",
+                          "type":  "video",
+                          "src":  "./simulatoin/pyro_rbd_01.mp4"
+                      },
+                      {
                           "name":  "Sim_01",
                           "type":  "video",
                           "src":  "./simulatoin/Sim_01.mp4"
